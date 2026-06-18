@@ -1,0 +1,1068 @@
+entity AbcIndicator(abc_indicator) {
+  description String required unique maxlength(255),
+  indicator String required unique maxlength(1),
+  risklevel String required unique maxlength(255),
+  status String required unique maxlength(255)
+}
+
+entity FixedAsset(fixed_asset) {
+  acquiredDate Instant,
+  assetCode String maxlength(255),
+  capitalizedDate Instant,
+  capitalizedValue BigDecimal,
+  depreciationRate BigDecimal,
+  depreciationStartDate Instant,
+  depreciationYear BigDecimal,
+  description String required maxlength(255),
+  disposedDate Instant,
+  localDescription String maxlength(255),
+  memo String maxlength(255),
+  projectNumber String maxlength(255)
+}
+
+entity AssetType(asset_type) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity BillOfMaterial(bill_of_material) {
+  constTypeMaterial String maxlength(255),
+  description String required maxlength(255),
+  dimension String maxlength(255),
+  drawingNumber String maxlength(255),
+  ehssCritical Boolean,
+  grossWeight BigDecimal,
+  localDescription String maxlength(255),
+  modelNumber String maxlength(255),
+  partNumber String maxlength(255),
+  regulatory Boolean,
+  safetyStock BigDecimal,
+  serialNumber String maxlength(255),
+  setSize BigDecimal,
+  tag String unique maxlength(125)
+}
+
+entity DepreciationTime(depreciation_time) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity DepreciationType(depreciation_type) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity EhssCriticalType(ehss_critical_type) {
+  category String required maxlength(255),
+  description String required maxlength(255),
+  riskMatrix String required maxlength(255),
+  root Boolean
+}
+
+entity Equipment(equipment) {
+  acquiredDate Instant,
+  constTypeMaterial String maxlength(255),
+  description String required maxlength(255),
+  dimension String maxlength(255),
+  disposedDate Instant,
+  drawingNumber String maxlength(255),
+  ehssCritical Boolean,
+  equipmentStatus EquipmentStatus,
+  grossWeight BigDecimal,
+  localDescription String maxlength(255),
+  maintCost BigDecimal,
+  maintLaborCost BigDecimal,
+  maintLaborHours BigDecimal,
+  maintMaterialCost BigDecimal,
+  manufactureDate Instant,
+  memo String maxlength(255),
+  modelNUmber String maxlength(255),
+  onServiceDate Instant,
+  partNumber String maxlength(255),
+  regulatory Boolean,
+  rollupCost Boolean,
+  safetyStock BigDecimal,
+  serialNumber String maxlength(255),
+  setSize BigDecimal,
+  tag String unique maxlength(125),
+  warrantyEndDate Instant,
+  warrantyStartDate Instant
+}
+
+entity FunctionalLocation(functional_location) {
+  description String required maxlength(255),
+  drawingNumber String maxlength(255),
+  memo String maxlength(255),
+  root Boolean,
+  tag String unique maxlength(125)
+}
+
+entity MeasuringPoint(measuring_point) {
+  description String maxlength(255),
+  location String maxlength(255),
+  tag String required unique maxlength(255)
+}
+
+entity MeasuringRecord(measuring_record) {
+  booleanValue Boolean,
+  description String maxlength(255),
+  floatValue BigDecimal,
+  measuringDate Instant,
+  newInstrument Boolean,
+  stringValue String maxlength(255)
+}
+
+entity MeasuringType(measuring_type) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity ObjectDamage(object_damage) {
+  codeGroup String required maxlength(255),
+  codeGroupDescription String required maxlength(255),
+  damageCode String required maxlength(255),
+  damageCodeDescription String required maxlength(255)
+}
+
+entity ObjectDamageCause(object_damage_cause) {
+  causeCode String required maxlength(255),
+  causeCodeDescription String required maxlength(255),
+  codeGroup String required maxlength(255),
+  codeGroupDescription String required maxlength(255),
+  explanation String required maxlength(255)
+}
+
+entity ObjectFailureInformation(object_failure_information) {
+
+  directCause String maxlength(255),
+  influence String maxlength(255),
+  rootCause String maxlength(255),
+  solution String maxlength(255),
+  suggestion String maxlength(255)
+}
+
+entity ObjectFailurePartCode(object_failure_part_code) {
+
+  codegroup String required maxlength(255),
+  codeGroupDescription String required maxlength(255),
+  partCode String required maxlength(255),
+  partCodeDescription String required maxlength(255)
+}
+
+entity OperationRelationship(operation_relationship) {
+  description String required maxlength(255),
+  type String required unique maxlength(255)
+}
+
+entity PlantLocation(plant_location) {
+
+  description String required unique maxlength(540),
+  location String required unique maxlength(510)
+}
+
+entity PlantSection(plant_section) {
+
+  description String required unique maxlength(255),
+  section String required unique maxlength(255),
+  sectionPhoneNumber String required maxlength(255)
+}
+
+entity PreventiveMaintenanceDetail(preventive_maintenance_detail) {
+
+  baseRuntime Boolean,
+  description String maxlength(255),
+  method String maxlength(255),
+  runtimeCycle Integer,
+  serialNumber Integer,
+  singleCycle Integer,
+  standard String maxlength(255),
+  tool String maxlength(255)
+}
+
+entity PreventiveMaintenancePlan(preventive_maintenance_plan) {
+
+  baseRuntime Boolean,
+  description String maxlength(255),
+  serialNumber Integer,
+  startDate Instant
+}
+
+entity ProcessMedium(process_medium) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity RefurbishedPartStatus(refurbished_part_status) {
+
+  bomtype String maxlength(255),
+  code String maxlength(255),
+  description String maxlength(255),
+  memo String maxlength(255)
+}
+
+entity SpecialEquipment(special_equipment) {
+
+  buildDate LocalDate,
+  buildUnitName String maxlength(200),
+  buildUnitUnitCode String maxlength(18),
+  unitName String maxlength(200),
+  desUseDate Integer,
+  designDate LocalDate,
+  designUnitCode String maxlength(18),
+  designUnitName String maxlength(200),
+  disposedDate Instant,
+  equipmentCategory String maxlength(64),
+  equipmentCode String maxlength(64),
+  equipmentName String maxlength(128),
+  equipmentRegCode String maxlength(20),
+  equipmentRetCode String maxlength(20),
+  equipmentStatus EquipmentStatus,
+  equipmentType String maxlength(4),
+  equipmentVariety String maxlength(128),
+  insDate LocalDate,
+  insOrg String maxlength(200),
+  insOrgName String maxlength(200),
+  insOrgNum String maxlength(18),
+  insOrgUnitCode String maxlength(18),
+  insRepNum String maxlength(64),
+  manDate LocalDate,
+  manUnitCode String maxlength(18),
+  manUnitName String maxlength(256),
+  memo String maxlength(255),
+  mnuInsOrgUnitCode String maxlength(18),
+  onServiceDate Instant,
+  proUnitCode String maxlength(18),
+  prodNum String maxlength(64),
+  repUnitDate LocalDate,
+  repUnitName String maxlength(200),
+  safetyLevel String maxlength(10),
+  testLicNum String maxlength(20),
+  testUnitCode String maxlength(18),
+  testUnitName String maxlength(200),
+  typeSpec String maxlength(200),
+  useDate LocalDate,
+  useRegNum String maxlength(32),
+  useStatus String maxlength(10),
+  useStatusUpdate LocalDate,
+  useUnitAddr String maxlength(512),
+  useUnitCode String maxlength(18),
+  useUnitNum String maxlength(20),
+  useUnitSiteAddr String maxlength(20)
+}
+
+entity TechnicalObjectCategory(technical_object_category) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity TechnicalObjectDowntimeCode(technical_object_downtime_code) {
+
+  category String maxlength(255),
+  code String maxlength(255),
+  description String maxlength(255),
+  localDescription String maxlength(255),
+  memo String maxlength(255),
+  station String maxlength(255),
+  type String maxlength(255)
+}
+
+entity TechnicalObjectLubrication(technical_object_lubrication) {
+
+  cycleOfInterval Long required,
+  cycleOfRuntime Long required,
+  description String required maxlength(255),
+  fillINGQuantity BigDecimal,
+  lubricationPoint String required maxlength(255)
+}
+
+entity TechnicalObjectParameter(technical_object_parameter) {
+
+  parameterName String required maxlength(255),
+  parameterValue String required maxlength(255)
+}
+
+entity TechnicalObjectRegulatoryType(technical_object_regulatory_type) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255),
+  memo String maxlength(255),
+  root Boolean
+}
+
+entity TechnicalObjectType(technical_object_type) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255),
+  root Boolean
+}
+
+entity Currency(currency) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255),
+  showable Boolean
+}
+
+enum  RecordStatus {
+  DRAFT, VALIDATED, PENDING_INFO, APPROVED,DELETED
+}
+
+entity UnitOfMeasure(unit_of_measure) {
+
+  description String maxlength(65535),
+  measurement String maxlength(255),
+  symbol String maxlength(255),
+  uomSystem String maxlength(255),
+  type String maxlength(255),
+  unit String maxlength(255)
+}
+
+entity ArchiveType(archive_type) {
+
+  code String maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity BookClassification(book_classification) {
+
+  code String maxlength(255),
+  description String maxlength(255),
+  root Boolean
+}
+
+entity Documentation(documentation) {
+
+  filename String required unique maxlength(255),
+  filepath String maxlength(1024),
+  filetype String maxlength(255),
+  length Long,
+  md5code String maxlength(255),
+  originalFileName String required maxlength(255),
+  shaValue String maxlength(255),
+  uploadDate Instant
+}
+
+entity DocumentationLibrary(documentation_library) {
+
+  author String maxlength(255),
+  code String maxlength(1024),
+  copyQuantity Integer,
+  edition String maxlength(255),
+  editionDate Instant,
+  expirationDate Instant,
+  filename String required unique maxlength(255),
+  filepath String maxlength(1024),
+  filetype String maxlength(255),
+  isbn String maxlength(255),
+  lastModified Instant,
+  length Long,
+  location String maxlength(255),
+  md5code String maxlength(255),
+  nextAuditDate Instant,
+  originalFileName String required maxlength(255),
+  publisher String maxlength(255),
+  registrationDate Instant,
+  shaValue String maxlength(255),
+  subSeriesNumber String maxlength(1024),
+  subSeriesTitle String maxlength(1024),
+  subTitle String maxlength(1024),
+  title String maxlength(1024),
+  uploadDate Instant,
+  url String maxlength(255)
+}
+
+entity DocumentationType(documentation_type) {
+
+  code String maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity StandardType(standard_type) {
+
+  code String maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity TrainingType(training_type) {
+
+  code String maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity CalculationMethod(calculation_method) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity DevelopmentType(development_type) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity KeyPerformanceClass(key_performance_class) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity KeyPerformanceDefine(key_performance_define) {
+
+  dataFrom String required maxlength(255),
+  dataOwner String required maxlength(255),
+  defineDescription String required maxlength(255),
+  monthScoreDefine String required maxlength(255),
+  percent Boolean,
+  performanceWeight BigDecimal,
+  performanceYear Integer required,
+  serialNumber Integer,
+  yearTodayScoreDefine String required maxlength(255)
+}
+
+entity KeyPerformanceDefineDetail(key_performance_define_detail) {
+
+  performance String required maxlength(255),
+  rate String maxlength(255),
+  score Integer required
+}
+
+entity KeyPerformanceIndex(key_performance_index) {
+
+  denominator BigDecimal,
+  description String maxlength(255),
+  memo String maxlength(255),
+  kpiMonth Month,
+  numerator BigDecimal,
+  performance BigDecimal
+}
+
+entity KeyPerformanceType(key_performance_type) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity OrderInformation(order_information) {
+  barcodeMessage String maxlength(255),
+  color String maxlength(255),
+  grade String maxlength(255),
+  labelTemplate String maxlength(255),
+  labelUrl String maxlength(255),
+  mrpController String maxlength(255),
+  processOrder String unique maxlength(255),
+  productBatch String maxlength(255),
+  productMaterial String maxlength(255),
+  productMaterialDesc String maxlength(255),
+  quantity BigDecimal,
+  recipeGroup String maxlength(255),
+  recipeGroupDesc String maxlength(255),
+  uom String maxlength(255)
+}
+
+entity LabelPrintHistorical(label_print_historical) {
+  mrpController String maxlength(255),
+  barcodeMessage String maxlength(255),
+  color String maxlength(255),
+  createdBy String maxlength(255),
+  createdDate Instant,
+  grade String maxlength(255),
+  labelText String maxlength(255),
+  lastModifiedBy String maxlength(255),
+  lastModifiedDate Instant,
+  processOrder String maxlength(255),
+  productBatch String maxlength(255),
+  productMaterial String maxlength(255),
+  productMaterialDesc String maxlength(255),
+  recipeGroup String maxlength(255),
+  recipeGroupDesc String maxlength(255),
+  serialNumber Integer,
+  sublotNumber String maxlength(255)
+}
+
+entity LabelTemplateInformation(label_template_information) {
+  labelDesc String maxlength(255),
+  labelSample String maxlength(255),
+  labelTemplate String maxlength(255),
+  labelType String maxlength(255),
+}
+
+entity MaterialCategory(material_category) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity MaterialDictionary(material_dictionary) {
+
+  classAbbrivaition String maxlength(255),
+  classDefinition String maxlength(1255),
+  directMaterial String maxlength(255),
+  itemRef String maxlength(255),
+  mandatoryInd String maxlength(255),
+  materialClass String maxlength(255),
+  podSeq String maxlength(255),
+  property String maxlength(255),
+  propertyAbbreviation String maxlength(255),
+  propertyDefinition String maxlength(1255),
+  sfdSeq String maxlength(255)
+}
+
+entity MaterialDiscipline(material_discipline) {
+
+  description String required maxlength(255),
+  discipline String required maxlength(255)
+}
+
+entity MaterialInstockCategory(material_instock_category) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity MaterialInstockInformation(material_instock_information) {
+
+  expirationDate Instant,
+  goodReceiveNumber String maxlength(255),
+  instockDate Instant,
+  memo String maxlength(255),
+  outstockedQuantity BigDecimal,
+  quantity BigDecimal
+}
+
+entity MaterialInstockType(material_instock_type) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity MaterialInventory(material_inventory) {
+
+  availableQuantity BigDecimal,
+  avgUnitCost BigDecimal,
+  category String maxlength(255),
+  code String unique maxlength(255),
+  criticalPart Boolean,
+  generalLedgerAccount String maxlength(255),
+  hazardousMaterial Boolean,
+  instockRequirement String maxlength(255),
+  longDescription String maxlength(65535),
+  materialName String maxlength(255),
+  maxLevel BigDecimal,
+  minLevel BigDecimal,
+  onOrderQuantity BigDecimal,
+  purpose String maxlength(255),
+  reOrderPoint BigDecimal,
+  reOrderQuantity BigDecimal,
+  reServedQuantity BigDecimal,
+  safetyStockQuantity BigDecimal,
+  shelfLifeDay Long,
+  shortDescription String maxlength(255),
+  stockQuantity BigDecimal,
+  toOrderQuantity BigDecimal,
+  totalInstockedQuantity BigDecimal,
+  totalOutstockedQuantity BigDecimal,
+  useLife Boolean
+}
+
+entity MaterialOutstockInformation(material_outstock_information) {
+
+  memo String maxlength(255),
+  outstockDate Instant,
+  quantity BigDecimal
+}
+
+entity MaterialOutstockType(material_outstock_type) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity MaterialType(material_type) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity ProcurementCategory(procurement_category) {
+
+  code String required maxlength(255),
+  description String required maxlength(255)
+}
+
+entity ProcurementInformation(procurement_information) {
+
+  instocked BigDecimal,
+  memo String maxlength(255),
+  purchaseOrder String maxlength(255),
+  purchaseOrderDate Instant,
+  quantity BigDecimal,
+  requisition String maxlength(255),
+  requisitionDate Instant,
+  unitPrice BigDecimal
+}
+
+entity ProcurementPriority(procurement_priority) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity ServiceDictionary(service_dictionary) {
+
+  category String maxlength(255),
+  isicActivityTitle String maxlength(1255),
+  isicCode String maxlength(255),
+  sapCode String maxlength(255),
+  serviceAction String maxlength(255),
+  serviceMaster String maxlength(255),
+  serviceMasterDefinition String maxlength(1255),
+  subCategory String maxlength(255)
+}
+
+entity StorageLocation(storage_location) {
+
+  description String maxlength(255),
+  location String required maxlength(255)
+}
+
+entity UnspscCode(unspsc_code) {
+
+  chineseDescription String maxlength(255),
+  code String maxlength(255),
+  englishDescription String maxlength(255),
+  memo String maxlength(255),
+  root Boolean
+}
+
+entity Warehouse(warehouse) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity CompetencyLevel(competency_level) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255),
+  level String required unique maxlength(255)
+}
+
+entity CostCenter(cost_center) {
+  code String required unique maxlength(10),
+  description String required unique maxlength(255)
+}
+
+entity JobGrade(job_grade) {
+  code String required maxlength(255),
+  description String required maxlength(255)
+}
+
+entity Organization(organization) {
+
+  active Boolean,
+  code String required unique maxlength(255),
+  fax String maxlength(255),
+  mail String maxlength(255),
+  organizationName String required unique maxlength(255),
+  phone String maxlength(255),
+  postalCode String maxlength(255),
+  responsibility String required maxlength(255),
+  contact String required maxlength(255),
+  web String maxlength(255)
+}
+
+entity  Department(department) {
+  code String required unique maxlength(255),
+  fax String maxlength(255),
+  mail String maxlength(255),
+  departmentName String required unique maxlength(255),
+  phone String maxlength(255),
+  postalCode String maxlength(255),
+  responsibility String required maxlength(255),
+  web String maxlength(255)
+}
+
+@Embedded
+entity Address {
+  city String maxlength(255),
+  company String maxlength(255),
+  country String maxlength(255),
+  province String maxlength(255),
+  street String maxlength(255),
+  address String maxlength(255),
+  zip String maxlength(255)
+}
+
+enum  AddressType{
+  HOME,OFFICE
+}
+
+enum EquipmentStatus{
+OFFLINE,	
+STARTING,	
+IDLE,	
+RUNNING,
+STOPPING,	
+WARNING,
+ERROR,	
+EMERGENCY,	
+MAINTENANCE
+}
+
+enum Month{
+JANUARY, FEBRUARY, MARCH, APRIL, MAY, JUNE,
+    JULY, AUGUST, SEPTEMBER, OCTOBER, NOVEMBER, DECEMBER
+}
+entity Employee(employee) {
+  firstName String
+  lastName String
+  email String
+  phoneNumber String
+  hireDate Instant
+  salary Long
+  birthday Instant,
+  dateOfEnrollment Instant,
+  fax String maxlength(255),
+  fullName String maxlength(255),
+  identificationNumber String maxlength(255),
+  sex String maxlength(255)
+
+}
+
+entity EmployeeType(employee_type) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity PositionRole(position_role) {
+
+  code String required unique maxlength(255),
+  description String required maxlength(255),
+  jobTitle String maxlength(255)
+}
+
+entity PositionRoleCompetency(position_role_competency) {
+
+  description String required unique maxlength(255),
+  topic String required unique maxlength(255)
+}
+
+
+entity PackingMachineStatus(packing_machine_status) {
+  createdBy String maxlength(255),
+  createdDate Instant,
+  ffsOneInLineFive Boolean,
+  ffsOneInLineFour Boolean,
+  ffsOneInLineOne Boolean,
+  ffsOneInLineThree Boolean,
+  ffsOneInLineTwo Boolean,
+  ffsOneOperation Boolean,
+  ffsOneReady Boolean,
+  ffsTwoInLineFive Boolean,
+  ffsTwoInLineFour Boolean,
+  ffsTwoInLineOne Boolean,
+  ffsTwoInLineThree Boolean,
+  ffsTwoInLineTwo Boolean,
+  ffsTwoOperation Boolean,
+  ffsTwoReady Boolean,
+  lastModifiedBy String maxlength(255),
+  lastModifiedDate Instant
+}
+
+entity ProductInformation(product_information) {
+  color String required maxlength(255),
+  description String required maxlength(255),
+  grade String required maxlength(255),
+  materialCode String required maxlength(255)
+}
+
+entity ProductLine(product_line) {
+
+  description String required maxlength(255),
+  lineCode String required maxlength(255)
+}
+
+entity ProductType(product_type) {
+
+  code String required maxlength(255),
+  description String required maxlength(255)
+}
+
+entity ScrewShaftType(screw_shaft_type) {
+
+  code String required maxlength(255),
+  description String required maxlength(255)
+}
+
+entity ShiftPlan(shift_plan) {
+
+  code String required maxlength(255),
+  description String required maxlength(255)
+}
+
+entity QualityClassification(quality_classification) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity QualityDandleType(quality_handle_type) {
+
+  code String required maxlength(255),
+  description String required maxlength(255),
+  memo String maxlength(255)
+}
+
+entity JobConfiguration(job_configuration) {
+
+  cron String required maxlength(255),
+  description String required unique maxlength(255),
+  enable Boolean,
+  endDate Instant,
+  jobGroup String required maxlength(255),
+  jobName String required unique maxlength(255),
+  jobType String required maxlength(255),
+  startDate Instant
+}
+
+entity LanguageConfiguration(language_configuration) {
+
+  en String maxlength(255),
+  label String unique maxlength(255),
+  zh String maxlength(255)
+}
+
+entity MailConfiguration(mail_configuration) {
+
+  description String required maxlength(255),
+  mailCopyRecipient String required maxlength(255),
+  mailRecipient String required maxlength(255),
+  recipientName String maxlength(255),
+  template String required maxlength(255),
+  title String required maxlength(255)
+}
+
+entity ReportConfiguration(report_configuration) {
+
+  description String required maxlength(255),
+  entityClasses String maxlength(255),
+  parameters String maxlength(255),
+  title String required maxlength(255)
+}
+
+entity ReportMailConfiguration(report_mail_configuration) {
+
+  attachReport Boolean,
+  classname String required maxlength(255),
+  description String required maxlength(255),
+  parameters String maxlength(255),
+  sqlQuery String required maxlength(255),
+  subreport String maxlength(255),
+  subreportClass String maxlength(255),
+  template String required maxlength(255),
+  title String required maxlength(255)
+}
+
+entity ScheduleJobType(schedule_job_type) {
+
+  description String required maxlength(255),
+  type String required maxlength(255)
+}
+
+entity SubsystemConfiguration(subsystem_configuration) {
+
+  code String maxlength(255),
+  description String maxlength(255),
+  orderBy String maxlength(255),
+  remark String maxlength(255),
+  state Boolean,
+  url String maxlength(255)
+}
+
+entity TableConfiguration(table_configuration) {
+
+  classname String required maxlength(255),
+  description String unique maxlength(255),
+  displayEnable Boolean required,
+  displayField String required maxlength(255),
+  fieldLabel String required maxlength(255),
+  fieldName String required maxlength(255),
+  fieldOrder Integer required,
+  formShowCode String maxlength(255),
+  layout String maxlength(255),
+  roles String maxlength(255),
+  sortEnable Boolean required,
+  width String maxlength(255)
+}
+
+entity TrainingCourse(training_course) {
+
+  description String required unique maxlength(255),
+  duringTime BigDecimal,
+  topic String required unique maxlength(255)
+}
+
+entity TrainingMatrix(training_matrix) {
+
+  description String maxlength(255)
+}
+
+entity Activity(activity) {
+
+  activityNumber String required maxlength(255),
+  actualCompleteDate Instant,
+  actualStartDate Instant,
+  description String required maxlength(512),
+  downtimeHours BigDecimal,
+  durationHours BigDecimal,
+  interim Boolean,
+  laborHours BigDecimal,
+  memo String maxlength(255),
+  online Boolean,
+  originalPicture String maxlength(255),
+  planCompleteDate Instant,
+  planStartDate Instant,
+  product String maxlength(255),
+  qualityQuantity BigDecimal,
+  resultPicture String maxlength(255),
+  runtime BigDecimal,
+  submitDate Instant,
+  userComment String maxlength(255),
+  userRate Integer
+}
+
+entity ActivityCategory(activity_category) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity ActivityInitiator(activity_initiator) {
+  code String required unique maxlength(255),
+  description String required unique maxlength(255),
+  showEnable Boolean
+}
+
+entity ActivityPriority(activity_priority) {
+
+  complete String required unique maxlength(255),
+  description String required unique maxlength(250),
+  priority String required unique maxlength(20),
+  schedule String required unique maxlength(255)
+}
+
+entity ActivityStatus(activity_status) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity GeneralWorkPermit(general_work_permit) {
+
+  approval Boolean,
+  code String maxlength(255),
+  description String maxlength(255),
+  memo String maxlength(255),
+  planFinishTime Instant,
+  planStartTime Instant
+}
+
+entity HazardMitigationActivity(hazard_mitigation_activity) {
+
+  approval Boolean,
+  code String required maxlength(255),
+  memo String maxlength(255),
+  mitigation String required maxlength(255),
+  template Boolean
+}
+
+entity JobSafetyAnalysis(job_safety_analysis) {
+
+  approval Boolean,
+  code String required maxlength(255),
+  memo String maxlength(255),
+  stepDescription String required maxlength(255),
+  template Boolean
+}
+
+entity LotoConfigurationInformation(loto_configuration_information) {
+
+  lotoCountReminder String maxlength(255),
+  lotoExecution String maxlength(255),
+  preparation String maxlength(255),
+  restorationEnergySource String maxlength(255),
+  safetyReminder String maxlength(255),
+  shutdown String maxlength(255),
+  title String maxlength(255)
+}
+
+entity LotoLabelInformation(loto_label_information) {
+
+  lastWorkProcess String maxlength(255),
+  lastWorkProcessComment String maxlength(255),
+  location String maxlength(255),
+  lotoTag String unique maxlength(255),
+  nextAuditDate Instant,
+  note String maxlength(255),
+  oldEquipmentDescription String maxlength(255),
+  oldEquipmentTag String unique maxlength(255),
+  oldLotoTag String unique maxlength(255)
+}
+
+entity LotoSourceDetail(loto_source_detail) {
+
+  dimension String maxlength(255),
+  isolatePointTag String maxlength(255),
+  location String maxlength(255),
+  method String maxlength(255),
+  note String maxlength(255),
+  oldSourceTag String maxlength(255),
+  releaseEnergy String maxlength(255),
+  returnServiceOrder Integer,
+  verification String maxlength(255)
+}
+
+entity PermitSafetyCheck(permit_safety_check) {
+
+  approval Boolean,
+  description String maxlength(255),
+  memo String maxlength(255),
+  result String maxlength(255),
+  template Boolean,
+  title String required maxlength(255)
+}
+
+entity PersonalProtectiveEquipment(personal_protective_equipment) {
+
+  description String maxlength(255),
+  ppeName String maxlength(255)
+}
+
+entity PotentialHazard(potential_hazard) {
+
+  code String required unique maxlength(255),
+  description String required unique maxlength(255)
+}
+
+entity WorkPermitType(work_permit_type) {
+
+  description String required maxlength(255),
+  workPermitName String required maxlength(255)
+}
+
+service * with serviceClass
+
+paginate * with pagination
+
+dto * with mapstruct
+
+filter *

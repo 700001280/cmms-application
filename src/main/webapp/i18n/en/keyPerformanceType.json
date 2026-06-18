@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceType": {
+      "home": {
+        "title": "Key Performance Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Key Performance Type",
+        "createOrEditLabel": "Create or edit a Key Performance Type",
+        "notFound": "No Key Performance Types found"
+      },
+      "created": "A new Key Performance Type is created with identifier { param }",
+      "updated": "A Key Performance Type is updated with identifier { param }",
+      "deleted": "A Key Performance Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Key Performance Type { id }?"
+      },
+      "detail": {
+        "title": "Key Performance Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

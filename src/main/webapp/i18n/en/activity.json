@@ -1,0 +1,43 @@
+{
+  "cmmsApplicationApp": {
+    "activity": {
+      "home": {
+        "title": "Activities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Activity",
+        "createOrEditLabel": "Create or edit a Activity",
+        "notFound": "No Activities found"
+      },
+      "created": "A new Activity is created with identifier { param }",
+      "updated": "A Activity is updated with identifier { param }",
+      "deleted": "A Activity is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Activity { id }?"
+      },
+      "detail": {
+        "title": "Activity"
+      },
+      "id": "ID",
+      "activityNumber": "Activity Number",
+      "actualCompleteDate": "Actual Complete Date",
+      "actualStartDate": "Actual Start Date",
+      "description": "Description",
+      "downtimeHours": "Downtime Hours",
+      "durationHours": "Duration Hours",
+      "interim": "Interim",
+      "laborHours": "Labor Hours",
+      "memo": "Memo",
+      "online": "Online",
+      "originalPicture": "Original Picture",
+      "planCompleteDate": "Plan Complete Date",
+      "planStartDate": "Plan Start Date",
+      "product": "Product",
+      "qualityQuantity": "Quality Quantity",
+      "resultPicture": "Result Picture",
+      "runtime": "Runtime",
+      "submitDate": "Submit Date",
+      "userComment": "User Comment",
+      "userRate": "User Rate"
+    }
+  }
+}

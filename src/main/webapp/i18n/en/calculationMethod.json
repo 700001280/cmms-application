@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "calculationMethod": {
+      "home": {
+        "title": "Calculation Methods",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Calculation Method",
+        "createOrEditLabel": "Create or edit a Calculation Method",
+        "notFound": "No Calculation Methods found"
+      },
+      "created": "A new Calculation Method is created with identifier { param }",
+      "updated": "A Calculation Method is updated with identifier { param }",
+      "deleted": "A Calculation Method is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Calculation Method { id }?"
+      },
+      "detail": {
+        "title": "Calculation Method"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

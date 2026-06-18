@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+    <!--
+        Added the entity Activity.
+    -->
+    <changeSet id="20260618055637-1" author="jhipster">
+        <createTable tableName="activity">
+            <column name="id" type="bigint" autoIncrement="true" startWith="1500">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="activity_number" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+            <column name="actual_complete_date" type="${datetimeType}">
+                <constraints nullable="true" />
+            </column>
+            <column name="actual_start_date" type="${datetimeType}">
+                <constraints nullable="true" />
+            </column>
+            <column name="description" type="varchar(512)">
+                <constraints nullable="false" />
+            </column>
+            <column name="downtime_hours" type="decimal(21,2)">
+                <constraints nullable="true" />
+            </column>
+            <column name="duration_hours" type="decimal(21,2)">
+                <constraints nullable="true" />
+            </column>
+            <column name="interim" type="boolean">
+                <constraints nullable="true" />
+            </column>
+            <column name="labor_hours" type="decimal(21,2)">
+                <constraints nullable="true" />
+            </column>
+            <column name="memo" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="online" type="boolean">
+                <constraints nullable="true" />
+            </column>
+            <column name="original_picture" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="plan_complete_date" type="${datetimeType}">
+                <constraints nullable="true" />
+            </column>
+            <column name="plan_start_date" type="${datetimeType}">
+                <constraints nullable="true" />
+            </column>
+            <column name="product" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="quality_quantity" type="decimal(21,2)">
+                <constraints nullable="true" />
+            </column>
+            <column name="result_picture" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="runtime" type="decimal(21,2)">
+                <constraints nullable="true" />
+            </column>
+            <column name="submit_date" type="${datetimeType}">
+                <constraints nullable="true" />
+            </column>
+            <column name="user_comment" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="user_rate" type="integer">
+                <constraints nullable="true" />
+            </column>
+            <!-- jhipster-needle-liquibase-add-column - JHipster will add columns here -->
+        </createTable>
+        <dropDefaultValue tableName="activity" columnName="actual_complete_date" columnDataType="${datetimeType}"/>
+        <dropDefaultValue tableName="activity" columnName="actual_start_date" columnDataType="${datetimeType}"/>
+        <dropDefaultValue tableName="activity" columnName="plan_complete_date" columnDataType="${datetimeType}"/>
+        <dropDefaultValue tableName="activity" columnName="plan_start_date" columnDataType="${datetimeType}"/>
+        <dropDefaultValue tableName="activity" columnName="submit_date" columnDataType="${datetimeType}"/>
+    </changeSet>
+
+    <!-- jhipster-needle-liquibase-add-changeset - JHipster will add changesets here -->
+
+    <!--
+        Load sample data generated with Faker.js
+        - This data can be easily edited using a CSV editor (or even MS Excel) and
+          is located in the 'src/main/resources/config/liquibase/fake-data' directory
+        - By default this data is applied when running with the JHipster 'dev' profile.
+          This can be customized by adding or removing 'faker' in the 'spring.liquibase.contexts'
+          Spring Boot configuration key.
+    -->
+    <changeSet id="20260618055637-1-data" author="jhipster" context="faker">
+        <loadData
+                  file="../fake-data/activity.csv"
+                  relativeToChangelogFile="true"
+                  separator=";"
+                  tableName="activity"
+                  usePreparedStatements="true">
+            <column name="id" type="numeric"/>
+            <column name="activity_number" type="string"/>
+            <column name="actual_complete_date" type="date"/>
+            <column name="actual_start_date" type="date"/>
+            <column name="description" type="string"/>
+            <column name="downtime_hours" type="numeric"/>
+            <column name="duration_hours" type="numeric"/>
+            <column name="interim" type="boolean"/>
+            <column name="labor_hours" type="numeric"/>
+            <column name="memo" type="string"/>
+            <column name="online" type="boolean"/>
+            <column name="original_picture" type="string"/>
+            <column name="plan_complete_date" type="date"/>
+            <column name="plan_start_date" type="date"/>
+            <column name="product" type="string"/>
+            <column name="quality_quantity" type="numeric"/>
+            <column name="result_picture" type="string"/>
+            <column name="runtime" type="numeric"/>
+            <column name="submit_date" type="date"/>
+            <column name="user_comment" type="string"/>
+            <column name="user_rate" type="numeric"/>
+            <!-- jhipster-needle-liquibase-add-loadcolumn - JHipster (and/or extensions) can add load columns here -->
+        </loadData>
+    </changeSet>
+</databaseChangeLog>

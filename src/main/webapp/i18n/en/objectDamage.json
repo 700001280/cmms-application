@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "objectDamage": {
+      "home": {
+        "title": "Object Damages",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Object Damage",
+        "createOrEditLabel": "Create or edit a Object Damage",
+        "notFound": "No Object Damages found"
+      },
+      "created": "A new Object Damage is created with identifier { param }",
+      "updated": "A Object Damage is updated with identifier { param }",
+      "deleted": "A Object Damage is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Object Damage { id }?"
+      },
+      "detail": {
+        "title": "Object Damage"
+      },
+      "id": "ID",
+      "codeGroup": "Code Group",
+      "codeGroupDescription": "Code Group Description",
+      "damageCode": "Damage Code",
+      "damageCodeDescription": "Damage Code Description"
+    }
+  }
+}

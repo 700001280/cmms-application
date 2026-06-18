@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "trainingCourse": {
+      "home": {
+        "title": "Training Courses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Training Course",
+        "createOrEditLabel": "创建或编辑 Training Course",
+        "notFound": "No Training Courses found"
+      },
+      "created": "Training Course { param } 创建成功",
+      "updated": "Training Course { param } 更新成功",
+      "deleted": "Training Course { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Training Course { id } 吗？"
+      },
+      "detail": {
+        "title": "Training Course"
+      },
+      "id": "ID",
+      "description": "Description",
+      "duringTime": "During Time",
+      "topic": "Topic"
+    }
+  }
+}

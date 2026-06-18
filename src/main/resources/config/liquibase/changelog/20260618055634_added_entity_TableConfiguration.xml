@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+    <!--
+        Added the entity TableConfiguration.
+    -->
+    <changeSet id="20260618055634-1" author="jhipster">
+        <createTable tableName="table_configuration">
+            <column name="id" type="bigint" autoIncrement="true" startWith="1500">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="classname" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+            <column name="description" type="varchar(255)">
+                <constraints nullable="true" unique="true" uniqueConstraintName="ux_table_configuration__description" />
+            </column>
+            <column name="display_enable" type="boolean">
+                <constraints nullable="false" />
+            </column>
+            <column name="display_field" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+            <column name="field_label" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+            <column name="field_name" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+            <column name="field_order" type="integer">
+                <constraints nullable="false" />
+            </column>
+            <column name="form_show_code" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="layout" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="roles" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="sort_enable" type="boolean">
+                <constraints nullable="false" />
+            </column>
+            <column name="width" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <!-- jhipster-needle-liquibase-add-column - JHipster will add columns here -->
+        </createTable>
+    </changeSet>
+
+    <!-- jhipster-needle-liquibase-add-changeset - JHipster will add changesets here -->
+
+    <!--
+        Load sample data generated with Faker.js
+        - This data can be easily edited using a CSV editor (or even MS Excel) and
+          is located in the 'src/main/resources/config/liquibase/fake-data' directory
+        - By default this data is applied when running with the JHipster 'dev' profile.
+          This can be customized by adding or removing 'faker' in the 'spring.liquibase.contexts'
+          Spring Boot configuration key.
+    -->
+    <changeSet id="20260618055634-1-data" author="jhipster" context="faker">
+        <loadData
+                  file="../fake-data/table_configuration.csv"
+                  relativeToChangelogFile="true"
+                  separator=";"
+                  tableName="table_configuration"
+                  usePreparedStatements="true">
+            <column name="id" type="numeric"/>
+            <column name="classname" type="string"/>
+            <column name="description" type="string"/>
+            <column name="display_enable" type="boolean"/>
+            <column name="display_field" type="string"/>
+            <column name="field_label" type="string"/>
+            <column name="field_name" type="string"/>
+            <column name="field_order" type="numeric"/>
+            <column name="form_show_code" type="string"/>
+            <column name="layout" type="string"/>
+            <column name="roles" type="string"/>
+            <column name="sort_enable" type="boolean"/>
+            <column name="width" type="string"/>
+            <!-- jhipster-needle-liquibase-add-loadcolumn - JHipster (and/or extensions) can add load columns here -->
+        </loadData>
+    </changeSet>
+</databaseChangeLog>

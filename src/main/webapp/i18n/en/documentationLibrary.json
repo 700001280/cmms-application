@@ -1,0 +1,48 @@
+{
+  "cmmsApplicationApp": {
+    "documentationLibrary": {
+      "home": {
+        "title": "Documentation Libraries",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Documentation Library",
+        "createOrEditLabel": "Create or edit a Documentation Library",
+        "notFound": "No Documentation Libraries found"
+      },
+      "created": "A new Documentation Library is created with identifier { param }",
+      "updated": "A Documentation Library is updated with identifier { param }",
+      "deleted": "A Documentation Library is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Documentation Library { id }?"
+      },
+      "detail": {
+        "title": "Documentation Library"
+      },
+      "id": "ID",
+      "author": "Author",
+      "code": "Code",
+      "copyQuantity": "Copy Quantity",
+      "edition": "Edition",
+      "editionDate": "Edition Date",
+      "expirationDate": "Expiration Date",
+      "filename": "Filename",
+      "filepath": "Filepath",
+      "filetype": "Filetype",
+      "isbn": "Isbn",
+      "lastModified": "Last Modified",
+      "length": "Length",
+      "location": "Location",
+      "md5code": "Md 5 Code",
+      "nextAuditDate": "Next Audit Date",
+      "originalFileName": "Original File Name",
+      "publisher": "Publisher",
+      "registrationDate": "Registration Date",
+      "shaValue": "Sha Value",
+      "subSeriesNumber": "Sub Series Number",
+      "subSeriesTitle": "Sub Series Title",
+      "subTitle": "Sub Title",
+      "title": "Title",
+      "uploadDate": "Upload Date",
+      "url": "Url"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectLubrication": {
+      "home": {
+        "title": "Technical Object Lubrications",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Technical Object Lubrication",
+        "createOrEditLabel": "Create or edit a Technical Object Lubrication",
+        "notFound": "No Technical Object Lubrications found"
+      },
+      "created": "A new Technical Object Lubrication is created with identifier { param }",
+      "updated": "A Technical Object Lubrication is updated with identifier { param }",
+      "deleted": "A Technical Object Lubrication is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Technical Object Lubrication { id }?"
+      },
+      "detail": {
+        "title": "Technical Object Lubrication"
+      },
+      "id": "ID",
+      "cycleOfInterval": "Cycle Of Interval",
+      "cycleOfRuntime": "Cycle Of Runtime",
+      "description": "Description",
+      "fillINGQuantity": "Fill ING Quantity",
+      "lubricationPoint": "Lubrication Point"
+    }
+  }
+}

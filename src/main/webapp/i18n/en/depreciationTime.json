@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "depreciationTime": {
+      "home": {
+        "title": "Depreciation Times",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Depreciation Time",
+        "createOrEditLabel": "Create or edit a Depreciation Time",
+        "notFound": "No Depreciation Times found"
+      },
+      "created": "A new Depreciation Time is created with identifier { param }",
+      "updated": "A Depreciation Time is updated with identifier { param }",
+      "deleted": "A Depreciation Time is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Depreciation Time { id }?"
+      },
+      "detail": {
+        "title": "Depreciation Time"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "scheduleJobType": {
+      "home": {
+        "title": "Schedule Job Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Schedule Job Type",
+        "createOrEditLabel": "创建或编辑 Schedule Job Type",
+        "notFound": "No Schedule Job Types found"
+      },
+      "created": "Schedule Job Type { param } 创建成功",
+      "updated": "Schedule Job Type { param } 更新成功",
+      "deleted": "Schedule Job Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Schedule Job Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Schedule Job Type"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

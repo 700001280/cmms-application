@@ -1,0 +1,44 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055513"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "measuring_record",
+  "fields": [
+    {
+      "fieldName": "booleanValue",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "floatValue",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "measuringDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "newInstrument",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "stringValue",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "MeasuringRecord",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

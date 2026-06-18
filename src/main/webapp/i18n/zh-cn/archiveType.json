@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "archiveType": {
+      "home": {
+        "title": "Archive Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Archive Type",
+        "createOrEditLabel": "创建或编辑 Archive Type",
+        "notFound": "No Archive Types found"
+      },
+      "created": "Archive Type { param } 创建成功",
+      "updated": "Archive Type { param } 更新成功",
+      "deleted": "Archive Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Archive Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Archive Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

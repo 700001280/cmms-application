@@ -1,0 +1,37 @@
+{
+  "cmmsApplicationApp": {
+    "billOfMaterial": {
+      "home": {
+        "title": "Bill Of Materials",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Bill Of Material",
+        "createOrEditLabel": "创建或编辑 Bill Of Material",
+        "notFound": "No Bill Of Materials found"
+      },
+      "created": "Bill Of Material { param } 创建成功",
+      "updated": "Bill Of Material { param } 更新成功",
+      "deleted": "Bill Of Material { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Bill Of Material { id } 吗？"
+      },
+      "detail": {
+        "title": "Bill Of Material"
+      },
+      "id": "ID",
+      "constTypeMaterial": "Const Type Material",
+      "description": "Description",
+      "dimension": "Dimension",
+      "drawingNumber": "Drawing Number",
+      "ehssCritical": "Ehss Critical",
+      "grossWeight": "Gross Weight",
+      "localDescription": "Local Description",
+      "modelNumber": "Model Number",
+      "partNumber": "Part Number",
+      "regulatory": "Regulatory",
+      "safetyStock": "Safety Stock",
+      "serialNumber": "Serial Number",
+      "setSize": "Set Size",
+      "tag": "Tag"
+    }
+  }
+}

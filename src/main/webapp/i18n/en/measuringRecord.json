@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "measuringRecord": {
+      "home": {
+        "title": "Measuring Records",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Measuring Record",
+        "createOrEditLabel": "Create or edit a Measuring Record",
+        "notFound": "No Measuring Records found"
+      },
+      "created": "A new Measuring Record is created with identifier { param }",
+      "updated": "A Measuring Record is updated with identifier { param }",
+      "deleted": "A Measuring Record is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Measuring Record { id }?"
+      },
+      "detail": {
+        "title": "Measuring Record"
+      },
+      "id": "ID",
+      "booleanValue": "Boolean Value",
+      "description": "Description",
+      "floatValue": "Float Value",
+      "measuringDate": "Measuring Date",
+      "newInstrument": "New Instrument",
+      "stringValue": "String Value"
+    }
+  }
+}

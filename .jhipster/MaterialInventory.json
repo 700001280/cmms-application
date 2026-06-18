@@ -1,0 +1,132 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055558"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "material_inventory",
+  "fields": [
+    {
+      "fieldName": "availableQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "avgUnitCost",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "category",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "code",
+      "fieldType": "String",
+      "fieldValidateRules": ["unique", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "criticalPart",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "generalLedgerAccount",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "hazardousMaterial",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "instockRequirement",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "longDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "65535"
+    },
+    {
+      "fieldName": "materialName",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "maxLevel",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "minLevel",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "onOrderQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "purpose",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "reOrderPoint",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "reOrderQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "reServedQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "safetyStockQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "shelfLifeDay",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "shortDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "stockQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "toOrderQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "totalInstockedQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "totalOutstockedQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "useLife",
+      "fieldType": "Boolean"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "MaterialInventory",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

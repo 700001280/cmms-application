@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "refurbishedPartStatus": {
+      "home": {
+        "title": "Refurbished Part Statuses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Refurbished Part Status",
+        "createOrEditLabel": "创建或编辑 Refurbished Part Status",
+        "notFound": "No Refurbished Part Statuses found"
+      },
+      "created": "Refurbished Part Status { param } 创建成功",
+      "updated": "Refurbished Part Status { param } 更新成功",
+      "deleted": "Refurbished Part Status { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Refurbished Part Status { id } 吗？"
+      },
+      "detail": {
+        "title": "Refurbished Part Status"
+      },
+      "id": "ID",
+      "bomtype": "Bomtype",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

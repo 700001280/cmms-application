@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "standardType": {
+      "home": {
+        "title": "Standard Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Standard Type",
+        "createOrEditLabel": "创建或编辑 Standard Type",
+        "notFound": "No Standard Types found"
+      },
+      "created": "Standard Type { param } 创建成功",
+      "updated": "Standard Type { param } 更新成功",
+      "deleted": "Standard Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Standard Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Standard Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

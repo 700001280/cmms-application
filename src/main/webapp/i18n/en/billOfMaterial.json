@@ -1,0 +1,37 @@
+{
+  "cmmsApplicationApp": {
+    "billOfMaterial": {
+      "home": {
+        "title": "Bill Of Materials",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Bill Of Material",
+        "createOrEditLabel": "Create or edit a Bill Of Material",
+        "notFound": "No Bill Of Materials found"
+      },
+      "created": "A new Bill Of Material is created with identifier { param }",
+      "updated": "A Bill Of Material is updated with identifier { param }",
+      "deleted": "A Bill Of Material is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Bill Of Material { id }?"
+      },
+      "detail": {
+        "title": "Bill Of Material"
+      },
+      "id": "ID",
+      "constTypeMaterial": "Const Type Material",
+      "description": "Description",
+      "dimension": "Dimension",
+      "drawingNumber": "Drawing Number",
+      "ehssCritical": "Ehss Critical",
+      "grossWeight": "Gross Weight",
+      "localDescription": "Local Description",
+      "modelNumber": "Model Number",
+      "partNumber": "Part Number",
+      "regulatory": "Regulatory",
+      "safetyStock": "Safety Stock",
+      "serialNumber": "Serial Number",
+      "setSize": "Set Size",
+      "tag": "Tag"
+    }
+  }
+}

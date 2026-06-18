@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "materialOutstockInformation": {
+      "home": {
+        "title": "Material Outstock Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Material Outstock Information",
+        "createOrEditLabel": "创建或编辑 Material Outstock Information",
+        "notFound": "No Material Outstock Informations found"
+      },
+      "created": "Material Outstock Information { param } 创建成功",
+      "updated": "Material Outstock Information { param } 更新成功",
+      "deleted": "Material Outstock Information { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Material Outstock Information { id } 吗？"
+      },
+      "detail": {
+        "title": "Material Outstock Information"
+      },
+      "id": "ID",
+      "memo": "Memo",
+      "outstockDate": "Outstock Date",
+      "quantity": "Quantity"
+    }
+  }
+}

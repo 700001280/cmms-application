@@ -1,0 +1,63 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055545"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "key_performance_define",
+  "fields": [
+    {
+      "fieldName": "dataFrom",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "dataOwner",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "defineDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "monthScoreDefine",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "percent",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "performanceWeight",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "performanceYear",
+      "fieldType": "Integer",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "serialNumber",
+      "fieldType": "Integer"
+    },
+    {
+      "fieldName": "yearTodayScoreDefine",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "KeyPerformanceDefine",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "qualityClassification": {
+      "home": {
+        "title": "Quality Classifications",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Quality Classification",
+        "createOrEditLabel": "Create or edit a Quality Classification",
+        "notFound": "No Quality Classifications found"
+      },
+      "created": "A new Quality Classification is created with identifier { param }",
+      "updated": "A Quality Classification is updated with identifier { param }",
+      "deleted": "A Quality Classification is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Quality Classification { id }?"
+      },
+      "detail": {
+        "title": "Quality Classification"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

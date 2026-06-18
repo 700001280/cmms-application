@@ -1,0 +1,35 @@
+{
+  "cmmsApplicationApp": {
+    "tableConfiguration": {
+      "home": {
+        "title": "Table Configurations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Table Configuration",
+        "createOrEditLabel": "创建或编辑 Table Configuration",
+        "notFound": "No Table Configurations found"
+      },
+      "created": "Table Configuration { param } 创建成功",
+      "updated": "Table Configuration { param } 更新成功",
+      "deleted": "Table Configuration { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Table Configuration { id } 吗？"
+      },
+      "detail": {
+        "title": "Table Configuration"
+      },
+      "id": "ID",
+      "classname": "Classname",
+      "description": "Description",
+      "displayEnable": "Display Enable",
+      "displayField": "Display Field",
+      "fieldLabel": "Field Label",
+      "fieldName": "Field Name",
+      "fieldOrder": "Field Order",
+      "formShowCode": "Form Show Code",
+      "layout": "Layout",
+      "roles": "Roles",
+      "sortEnable": "Sort Enable",
+      "width": "Width"
+    }
+  }
+}

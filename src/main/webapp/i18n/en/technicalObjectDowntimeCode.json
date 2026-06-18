@@ -1,0 +1,30 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectDowntimeCode": {
+      "home": {
+        "title": "Technical Object Downtime Codes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Technical Object Downtime Code",
+        "createOrEditLabel": "Create or edit a Technical Object Downtime Code",
+        "notFound": "No Technical Object Downtime Codes found"
+      },
+      "created": "A new Technical Object Downtime Code is created with identifier { param }",
+      "updated": "A Technical Object Downtime Code is updated with identifier { param }",
+      "deleted": "A Technical Object Downtime Code is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Technical Object Downtime Code { id }?"
+      },
+      "detail": {
+        "title": "Technical Object Downtime Code"
+      },
+      "id": "ID",
+      "category": "Category",
+      "code": "Code",
+      "description": "Description",
+      "localDescription": "Local Description",
+      "memo": "Memo",
+      "station": "Station",
+      "type": "Type"
+    }
+  }
+}

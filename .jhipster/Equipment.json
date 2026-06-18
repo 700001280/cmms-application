@@ -1,0 +1,145 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055510"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "equipment",
+  "fields": [
+    {
+      "fieldName": "acquiredDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "constTypeMaterial",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "dimension",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "disposedDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "drawingNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "ehssCritical",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "equipmentStatus",
+      "fieldType": "EquipmentStatus",
+      "fieldValues": "OFFLINE,STARTING,IDLE,RUNNING,STOPPING,WARNING,ERROR,EMERGENCY,MAINTENANCE"
+    },
+    {
+      "fieldName": "grossWeight",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "localDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "maintCost",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "maintLaborCost",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "maintLaborHours",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "maintMaterialCost",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "manufactureDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "memo",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "modelNUmber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "onServiceDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "partNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "regulatory",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "rollupCost",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "safetyStock",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "serialNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "setSize",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "tag",
+      "fieldType": "String",
+      "fieldValidateRules": ["unique", "maxlength"],
+      "fieldValidateRulesMaxlength": "125"
+    },
+    {
+      "fieldName": "warrantyEndDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "warrantyStartDate",
+      "fieldType": "Instant"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "Equipment",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

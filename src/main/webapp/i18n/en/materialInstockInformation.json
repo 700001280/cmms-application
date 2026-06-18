@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "materialInstockInformation": {
+      "home": {
+        "title": "Material Instock Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Material Instock Information",
+        "createOrEditLabel": "Create or edit a Material Instock Information",
+        "notFound": "No Material Instock Informations found"
+      },
+      "created": "A new Material Instock Information is created with identifier { param }",
+      "updated": "A Material Instock Information is updated with identifier { param }",
+      "deleted": "A Material Instock Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Material Instock Information { id }?"
+      },
+      "detail": {
+        "title": "Material Instock Information"
+      },
+      "id": "ID",
+      "expirationDate": "Expiration Date",
+      "goodReceiveNumber": "Good Receive Number",
+      "instockDate": "Instock Date",
+      "memo": "Memo",
+      "outstockedQuantity": "Outstocked Quantity",
+      "quantity": "Quantity"
+    }
+  }
+}

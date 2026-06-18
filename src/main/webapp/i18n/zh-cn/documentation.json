@@ -1,0 +1,31 @@
+{
+  "cmmsApplicationApp": {
+    "documentation": {
+      "home": {
+        "title": "Documentations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Documentation",
+        "createOrEditLabel": "创建或编辑 Documentation",
+        "notFound": "No Documentations found"
+      },
+      "created": "Documentation { param } 创建成功",
+      "updated": "Documentation { param } 更新成功",
+      "deleted": "Documentation { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Documentation { id } 吗？"
+      },
+      "detail": {
+        "title": "Documentation"
+      },
+      "id": "ID",
+      "filename": "Filename",
+      "filepath": "Filepath",
+      "filetype": "Filetype",
+      "length": "Length",
+      "md5code": "Md 5 Code",
+      "originalFileName": "Original File Name",
+      "shaValue": "Sha Value",
+      "uploadDate": "Upload Date"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "objectFailurePartCode": {
+      "home": {
+        "title": "Object Failure Part Codes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Object Failure Part Code",
+        "createOrEditLabel": "创建或编辑 Object Failure Part Code",
+        "notFound": "No Object Failure Part Codes found"
+      },
+      "created": "Object Failure Part Code { param } 创建成功",
+      "updated": "Object Failure Part Code { param } 更新成功",
+      "deleted": "Object Failure Part Code { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Object Failure Part Code { id } 吗？"
+      },
+      "detail": {
+        "title": "Object Failure Part Code"
+      },
+      "id": "ID",
+      "codegroup": "Codegroup",
+      "codeGroupDescription": "Code Group Description",
+      "partCode": "Part Code",
+      "partCodeDescription": "Part Code Description"
+    }
+  }
+}

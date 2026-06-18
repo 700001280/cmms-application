@@ -1,0 +1,37 @@
+{
+  "cmmsApplicationApp": {
+    "orderInformation": {
+      "home": {
+        "title": "Order Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Order Information",
+        "createOrEditLabel": "创建或编辑 Order Information",
+        "notFound": "No Order Informations found"
+      },
+      "created": "Order Information { param } 创建成功",
+      "updated": "Order Information { param } 更新成功",
+      "deleted": "Order Information { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Order Information { id } 吗？"
+      },
+      "detail": {
+        "title": "Order Information"
+      },
+      "id": "ID",
+      "barcodeMessage": "Barcode Message",
+      "color": "Color",
+      "grade": "Grade",
+      "labelTemplate": "Label Template",
+      "labelUrl": "Label Url",
+      "mrpController": "Mrp Controller",
+      "processOrder": "Process Order",
+      "productBatch": "Product Batch",
+      "productMaterial": "Product Material",
+      "productMaterialDesc": "Product Material Desc",
+      "quantity": "Quantity",
+      "recipeGroup": "Recipe Group",
+      "recipeGroupDesc": "Recipe Group Desc",
+      "uom": "Uom"
+    }
+  }
+}

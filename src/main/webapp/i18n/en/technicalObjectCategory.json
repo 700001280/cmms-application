@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectCategory": {
+      "home": {
+        "title": "Technical Object Categories",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Technical Object Category",
+        "createOrEditLabel": "Create or edit a Technical Object Category",
+        "notFound": "No Technical Object Categories found"
+      },
+      "created": "A new Technical Object Category is created with identifier { param }",
+      "updated": "A Technical Object Category is updated with identifier { param }",
+      "deleted": "A Technical Object Category is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Technical Object Category { id }?"
+      },
+      "detail": {
+        "title": "Technical Object Category"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

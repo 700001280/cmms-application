@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "objectDamageCause": {
+      "home": {
+        "title": "Object Damage Causes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Object Damage Cause",
+        "createOrEditLabel": "创建或编辑 Object Damage Cause",
+        "notFound": "No Object Damage Causes found"
+      },
+      "created": "Object Damage Cause { param } 创建成功",
+      "updated": "Object Damage Cause { param } 更新成功",
+      "deleted": "Object Damage Cause { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Object Damage Cause { id } 吗？"
+      },
+      "detail": {
+        "title": "Object Damage Cause"
+      },
+      "id": "ID",
+      "causeCode": "Cause Code",
+      "causeCodeDescription": "Cause Code Description",
+      "codeGroup": "Code Group",
+      "codeGroupDescription": "Code Group Description",
+      "explanation": "Explanation"
+    }
+  }
+}

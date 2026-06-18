@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "materialOutstockType": {
+      "home": {
+        "title": "Material Outstock Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Material Outstock Type",
+        "createOrEditLabel": "创建或编辑 Material Outstock Type",
+        "notFound": "No Material Outstock Types found"
+      },
+      "created": "Material Outstock Type { param } 创建成功",
+      "updated": "Material Outstock Type { param } 更新成功",
+      "deleted": "Material Outstock Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Material Outstock Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Material Outstock Type"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

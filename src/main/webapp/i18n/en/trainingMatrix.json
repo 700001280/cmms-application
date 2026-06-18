@@ -1,0 +1,24 @@
+{
+  "cmmsApplicationApp": {
+    "trainingMatrix": {
+      "home": {
+        "title": "Training Matrices",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Training Matrix",
+        "createOrEditLabel": "Create or edit a Training Matrix",
+        "notFound": "No Training Matrices found"
+      },
+      "created": "A new Training Matrix is created with identifier { param }",
+      "updated": "A Training Matrix is updated with identifier { param }",
+      "deleted": "A Training Matrix is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Training Matrix { id }?"
+      },
+      "detail": {
+        "title": "Training Matrix"
+      },
+      "id": "ID",
+      "description": "Description"
+    }
+  }
+}

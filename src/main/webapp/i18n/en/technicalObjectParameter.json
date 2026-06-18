@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectParameter": {
+      "home": {
+        "title": "Technical Object Parameters",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Technical Object Parameter",
+        "createOrEditLabel": "Create or edit a Technical Object Parameter",
+        "notFound": "No Technical Object Parameters found"
+      },
+      "created": "A new Technical Object Parameter is created with identifier { param }",
+      "updated": "A Technical Object Parameter is updated with identifier { param }",
+      "deleted": "A Technical Object Parameter is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Technical Object Parameter { id }?"
+      },
+      "detail": {
+        "title": "Technical Object Parameter"
+      },
+      "id": "ID",
+      "parameterName": "Parameter Name",
+      "parameterValue": "Parameter Value"
+    }
+  }
+}

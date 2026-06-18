@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "activityPriority": {
+      "home": {
+        "title": "Activity Priorities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Activity Priority",
+        "createOrEditLabel": "创建或编辑 Activity Priority",
+        "notFound": "No Activity Priorities found"
+      },
+      "created": "Activity Priority { param } 创建成功",
+      "updated": "Activity Priority { param } 更新成功",
+      "deleted": "Activity Priority { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Activity Priority { id } 吗？"
+      },
+      "detail": {
+        "title": "Activity Priority"
+      },
+      "id": "ID",
+      "complete": "Complete",
+      "description": "Description",
+      "priority": "Priority",
+      "schedule": "Schedule"
+    }
+  }
+}

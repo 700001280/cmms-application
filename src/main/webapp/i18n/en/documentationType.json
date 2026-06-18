@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "documentationType": {
+      "home": {
+        "title": "Documentation Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Documentation Type",
+        "createOrEditLabel": "Create or edit a Documentation Type",
+        "notFound": "No Documentation Types found"
+      },
+      "created": "A new Documentation Type is created with identifier { param }",
+      "updated": "A Documentation Type is updated with identifier { param }",
+      "deleted": "A Documentation Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Documentation Type { id }?"
+      },
+      "detail": {
+        "title": "Documentation Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

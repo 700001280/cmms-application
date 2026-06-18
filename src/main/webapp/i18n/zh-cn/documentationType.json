@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "documentationType": {
+      "home": {
+        "title": "Documentation Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Documentation Type",
+        "createOrEditLabel": "创建或编辑 Documentation Type",
+        "notFound": "No Documentation Types found"
+      },
+      "created": "Documentation Type { param } 创建成功",
+      "updated": "Documentation Type { param } 更新成功",
+      "deleted": "Documentation Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Documentation Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Documentation Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

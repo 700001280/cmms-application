@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "objectDamageCause": {
+      "home": {
+        "title": "Object Damage Causes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Object Damage Cause",
+        "createOrEditLabel": "Create or edit a Object Damage Cause",
+        "notFound": "No Object Damage Causes found"
+      },
+      "created": "A new Object Damage Cause is created with identifier { param }",
+      "updated": "A Object Damage Cause is updated with identifier { param }",
+      "deleted": "A Object Damage Cause is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Object Damage Cause { id }?"
+      },
+      "detail": {
+        "title": "Object Damage Cause"
+      },
+      "id": "ID",
+      "causeCode": "Cause Code",
+      "causeCodeDescription": "Cause Code Description",
+      "codeGroup": "Code Group",
+      "codeGroupDescription": "Code Group Description",
+      "explanation": "Explanation"
+    }
+  }
+}

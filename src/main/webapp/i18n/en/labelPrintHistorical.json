@@ -1,0 +1,40 @@
+{
+  "cmmsApplicationApp": {
+    "labelPrintHistorical": {
+      "home": {
+        "title": "Label Print Historicals",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Label Print Historical",
+        "createOrEditLabel": "Create or edit a Label Print Historical",
+        "notFound": "No Label Print Historicals found"
+      },
+      "created": "A new Label Print Historical is created with identifier { param }",
+      "updated": "A Label Print Historical is updated with identifier { param }",
+      "deleted": "A Label Print Historical is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Label Print Historical { id }?"
+      },
+      "detail": {
+        "title": "Label Print Historical"
+      },
+      "id": "ID",
+      "mrpController": "Mrp Controller",
+      "barcodeMessage": "Barcode Message",
+      "color": "Color",
+      "createdBy": "Created By",
+      "createdDate": "Created Date",
+      "grade": "Grade",
+      "labelText": "Label Text",
+      "lastModifiedBy": "Last Modified By",
+      "lastModifiedDate": "Last Modified Date",
+      "processOrder": "Process Order",
+      "productBatch": "Product Batch",
+      "productMaterial": "Product Material",
+      "productMaterialDesc": "Product Material Desc",
+      "recipeGroup": "Recipe Group",
+      "recipeGroupDesc": "Recipe Group Desc",
+      "serialNumber": "Serial Number",
+      "sublotNumber": "Sublot Number"
+    }
+  }
+}

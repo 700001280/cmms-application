@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "measuringType": {
+      "home": {
+        "title": "Measuring Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Measuring Type",
+        "createOrEditLabel": "Create or edit a Measuring Type",
+        "notFound": "No Measuring Types found"
+      },
+      "created": "A new Measuring Type is created with identifier { param }",
+      "updated": "A Measuring Type is updated with identifier { param }",
+      "deleted": "A Measuring Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Measuring Type { id }?"
+      },
+      "detail": {
+        "title": "Measuring Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

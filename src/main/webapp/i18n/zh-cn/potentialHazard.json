@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "potentialHazard": {
+      "home": {
+        "title": "Potential Hazards",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Potential Hazard",
+        "createOrEditLabel": "创建或编辑 Potential Hazard",
+        "notFound": "No Potential Hazards found"
+      },
+      "created": "Potential Hazard { param } 创建成功",
+      "updated": "Potential Hazard { param } 更新成功",
+      "deleted": "Potential Hazard { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Potential Hazard { id } 吗？"
+      },
+      "detail": {
+        "title": "Potential Hazard"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

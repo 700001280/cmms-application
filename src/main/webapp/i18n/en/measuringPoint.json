@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "measuringPoint": {
+      "home": {
+        "title": "Measuring Points",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Measuring Point",
+        "createOrEditLabel": "Create or edit a Measuring Point",
+        "notFound": "No Measuring Points found"
+      },
+      "created": "A new Measuring Point is created with identifier { param }",
+      "updated": "A Measuring Point is updated with identifier { param }",
+      "deleted": "A Measuring Point is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Measuring Point { id }?"
+      },
+      "detail": {
+        "title": "Measuring Point"
+      },
+      "id": "ID",
+      "description": "Description",
+      "location": "Location",
+      "tag": "Tag"
+    }
+  }
+}

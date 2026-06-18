@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+    <!--
+        Added the entity PreventiveMaintenanceDetail.
+    -->
+    <changeSet id="20260618055522-1" author="jhipster">
+        <createTable tableName="preventive_maintenance_detail">
+            <column name="id" type="bigint" autoIncrement="true" startWith="1500">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="base_runtime" type="boolean">
+                <constraints nullable="true" />
+            </column>
+            <column name="description" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="method" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="runtime_cycle" type="integer">
+                <constraints nullable="true" />
+            </column>
+            <column name="serial_number" type="integer">
+                <constraints nullable="true" />
+            </column>
+            <column name="single_cycle" type="integer">
+                <constraints nullable="true" />
+            </column>
+            <column name="standard" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <column name="tool" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+            <!-- jhipster-needle-liquibase-add-column - JHipster will add columns here -->
+        </createTable>
+    </changeSet>
+
+    <!-- jhipster-needle-liquibase-add-changeset - JHipster will add changesets here -->
+
+    <!--
+        Load sample data generated with Faker.js
+        - This data can be easily edited using a CSV editor (or even MS Excel) and
+          is located in the 'src/main/resources/config/liquibase/fake-data' directory
+        - By default this data is applied when running with the JHipster 'dev' profile.
+          This can be customized by adding or removing 'faker' in the 'spring.liquibase.contexts'
+          Spring Boot configuration key.
+    -->
+    <changeSet id="20260618055522-1-data" author="jhipster" context="faker">
+        <loadData
+                  file="../fake-data/preventive_maintenance_detail.csv"
+                  relativeToChangelogFile="true"
+                  separator=";"
+                  tableName="preventive_maintenance_detail"
+                  usePreparedStatements="true">
+            <column name="id" type="numeric"/>
+            <column name="base_runtime" type="boolean"/>
+            <column name="description" type="string"/>
+            <column name="method" type="string"/>
+            <column name="runtime_cycle" type="numeric"/>
+            <column name="serial_number" type="numeric"/>
+            <column name="single_cycle" type="numeric"/>
+            <column name="standard" type="string"/>
+            <column name="tool" type="string"/>
+            <!-- jhipster-needle-liquibase-add-loadcolumn - JHipster (and/or extensions) can add load columns here -->
+        </loadData>
+    </changeSet>
+</databaseChangeLog>

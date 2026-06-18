@@ -1,0 +1,48 @@
+{
+  "cmmsApplicationApp": {
+    "materialInventory": {
+      "home": {
+        "title": "Material Inventories",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Material Inventory",
+        "createOrEditLabel": "创建或编辑 Material Inventory",
+        "notFound": "No Material Inventories found"
+      },
+      "created": "Material Inventory { param } 创建成功",
+      "updated": "Material Inventory { param } 更新成功",
+      "deleted": "Material Inventory { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Material Inventory { id } 吗？"
+      },
+      "detail": {
+        "title": "Material Inventory"
+      },
+      "id": "ID",
+      "availableQuantity": "Available Quantity",
+      "avgUnitCost": "Avg Unit Cost",
+      "category": "Category",
+      "code": "Code",
+      "criticalPart": "Critical Part",
+      "generalLedgerAccount": "General Ledger Account",
+      "hazardousMaterial": "Hazardous Material",
+      "instockRequirement": "Instock Requirement",
+      "longDescription": "Long Description",
+      "materialName": "Material Name",
+      "maxLevel": "Max Level",
+      "minLevel": "Min Level",
+      "onOrderQuantity": "On Order Quantity",
+      "purpose": "Purpose",
+      "reOrderPoint": "Re Order Point",
+      "reOrderQuantity": "Re Order Quantity",
+      "reServedQuantity": "Re Served Quantity",
+      "safetyStockQuantity": "Safety Stock Quantity",
+      "shelfLifeDay": "Shelf Life Day",
+      "shortDescription": "Short Description",
+      "stockQuantity": "Stock Quantity",
+      "toOrderQuantity": "To Order Quantity",
+      "totalInstockedQuantity": "Total Instocked Quantity",
+      "totalOutstockedQuantity": "Total Outstocked Quantity",
+      "useLife": "Use Life"
+    }
+  }
+}

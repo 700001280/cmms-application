@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "calculationMethod": {
+      "home": {
+        "title": "Calculation Methods",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Calculation Method",
+        "createOrEditLabel": "创建或编辑 Calculation Method",
+        "notFound": "No Calculation Methods found"
+      },
+      "created": "Calculation Method { param } 创建成功",
+      "updated": "Calculation Method { param } 更新成功",
+      "deleted": "Calculation Method { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Calculation Method { id } 吗？"
+      },
+      "detail": {
+        "title": "Calculation Method"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "procurementCategory": {
+      "home": {
+        "title": "Procurement Categories",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Procurement Category",
+        "createOrEditLabel": "创建或编辑 Procurement Category",
+        "notFound": "No Procurement Categories found"
+      },
+      "created": "Procurement Category { param } 创建成功",
+      "updated": "Procurement Category { param } 更新成功",
+      "deleted": "Procurement Category { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Procurement Category { id } 吗？"
+      },
+      "detail": {
+        "title": "Procurement Category"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "procurementCategory": {
+      "home": {
+        "title": "Procurement Categories",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Procurement Category",
+        "createOrEditLabel": "Create or edit a Procurement Category",
+        "notFound": "No Procurement Categories found"
+      },
+      "created": "A new Procurement Category is created with identifier { param }",
+      "updated": "A Procurement Category is updated with identifier { param }",
+      "deleted": "A Procurement Category is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Procurement Category { id }?"
+      },
+      "detail": {
+        "title": "Procurement Category"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

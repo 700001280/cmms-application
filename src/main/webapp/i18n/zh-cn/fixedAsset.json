@@ -1,0 +1,35 @@
+{
+  "cmmsApplicationApp": {
+    "fixedAsset": {
+      "home": {
+        "title": "Fixed Assets",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Fixed Asset",
+        "createOrEditLabel": "创建或编辑 Fixed Asset",
+        "notFound": "No Fixed Assets found"
+      },
+      "created": "Fixed Asset { param } 创建成功",
+      "updated": "Fixed Asset { param } 更新成功",
+      "deleted": "Fixed Asset { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Fixed Asset { id } 吗？"
+      },
+      "detail": {
+        "title": "Fixed Asset"
+      },
+      "id": "ID",
+      "acquiredDate": "Acquired Date",
+      "assetCode": "Asset Code",
+      "capitalizedDate": "Capitalized Date",
+      "capitalizedValue": "Capitalized Value",
+      "depreciationRate": "Depreciation Rate",
+      "depreciationStartDate": "Depreciation Start Date",
+      "depreciationYear": "Depreciation Year",
+      "description": "Description",
+      "disposedDate": "Disposed Date",
+      "localDescription": "Local Description",
+      "memo": "Memo",
+      "projectNumber": "Project Number"
+    }
+  }
+}

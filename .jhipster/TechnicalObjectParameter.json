@@ -1,0 +1,28 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055530"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "technical_object_parameter",
+  "fields": [
+    {
+      "fieldName": "parameterName",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "parameterValue",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "TechnicalObjectParameter",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

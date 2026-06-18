@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "materialOutstockInformation": {
+      "home": {
+        "title": "Material Outstock Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Material Outstock Information",
+        "createOrEditLabel": "Create or edit a Material Outstock Information",
+        "notFound": "No Material Outstock Informations found"
+      },
+      "created": "A new Material Outstock Information is created with identifier { param }",
+      "updated": "A Material Outstock Information is updated with identifier { param }",
+      "deleted": "A Material Outstock Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Material Outstock Information { id }?"
+      },
+      "detail": {
+        "title": "Material Outstock Information"
+      },
+      "id": "ID",
+      "memo": "Memo",
+      "outstockDate": "Outstock Date",
+      "quantity": "Quantity"
+    }
+  }
+}

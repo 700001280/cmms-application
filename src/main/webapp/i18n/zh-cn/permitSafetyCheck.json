@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "permitSafetyCheck": {
+      "home": {
+        "title": "Permit Safety Checks",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Permit Safety Check",
+        "createOrEditLabel": "创建或编辑 Permit Safety Check",
+        "notFound": "No Permit Safety Checks found"
+      },
+      "created": "Permit Safety Check { param } 创建成功",
+      "updated": "Permit Safety Check { param } 更新成功",
+      "deleted": "Permit Safety Check { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Permit Safety Check { id } 吗？"
+      },
+      "detail": {
+        "title": "Permit Safety Check"
+      },
+      "id": "ID",
+      "approval": "Approval",
+      "description": "Description",
+      "memo": "Memo",
+      "result": "Result",
+      "template": "Template",
+      "title": "Title"
+    }
+  }
+}

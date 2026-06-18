@@ -1,0 +1,31 @@
+{
+  "cmmsApplicationApp": {
+    "serviceDictionary": {
+      "home": {
+        "title": "Service Dictionaries",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Service Dictionary",
+        "createOrEditLabel": "创建或编辑 Service Dictionary",
+        "notFound": "No Service Dictionaries found"
+      },
+      "created": "Service Dictionary { param } 创建成功",
+      "updated": "Service Dictionary { param } 更新成功",
+      "deleted": "Service Dictionary { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Service Dictionary { id } 吗？"
+      },
+      "detail": {
+        "title": "Service Dictionary"
+      },
+      "id": "ID",
+      "category": "Category",
+      "isicActivityTitle": "Isic Activity Title",
+      "isicCode": "Isic Code",
+      "sapCode": "Sap Code",
+      "serviceAction": "Service Action",
+      "serviceMaster": "Service Master",
+      "serviceMasterDefinition": "Service Master Definition",
+      "subCategory": "Sub Category"
+    }
+  }
+}

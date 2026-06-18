@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "jobSafetyAnalysis": {
+      "home": {
+        "title": "Job Safety Analyses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Job Safety Analysis",
+        "createOrEditLabel": "Create or edit a Job Safety Analysis",
+        "notFound": "No Job Safety Analyses found"
+      },
+      "created": "A new Job Safety Analysis is created with identifier { param }",
+      "updated": "A Job Safety Analysis is updated with identifier { param }",
+      "deleted": "A Job Safety Analysis is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Job Safety Analysis { id }?"
+      },
+      "detail": {
+        "title": "Job Safety Analysis"
+      },
+      "id": "ID",
+      "approval": "Approval",
+      "code": "Code",
+      "memo": "Memo",
+      "stepDescription": "Step Description",
+      "template": "Template"
+    }
+  }
+}

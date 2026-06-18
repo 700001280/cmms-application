@@ -1,0 +1,30 @@
+{
+  "cmmsApplicationApp": {
+    "lotoConfigurationInformation": {
+      "home": {
+        "title": "Loto Configuration Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Loto Configuration Information",
+        "createOrEditLabel": "创建或编辑 Loto Configuration Information",
+        "notFound": "No Loto Configuration Informations found"
+      },
+      "created": "Loto Configuration Information { param } 创建成功",
+      "updated": "Loto Configuration Information { param } 更新成功",
+      "deleted": "Loto Configuration Information { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Loto Configuration Information { id } 吗？"
+      },
+      "detail": {
+        "title": "Loto Configuration Information"
+      },
+      "id": "ID",
+      "lotoCountReminder": "Loto Count Reminder",
+      "lotoExecution": "Loto Execution",
+      "preparation": "Preparation",
+      "restorationEnergySource": "Restoration Energy Source",
+      "safetyReminder": "Safety Reminder",
+      "shutdown": "Shutdown",
+      "title": "Title"
+    }
+  }
+}

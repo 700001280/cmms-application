@@ -1,0 +1,92 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055619"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "packing_machine_status",
+  "fields": [
+    {
+      "fieldName": "createdBy",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "createdDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "ffsOneInLineFive",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneInLineFour",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneInLineOne",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneInLineThree",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneInLineTwo",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneOperation",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsOneReady",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoInLineFive",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoInLineFour",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoInLineOne",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoInLineThree",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoInLineTwo",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoOperation",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "ffsTwoReady",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "lastModifiedBy",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "lastModifiedDate",
+      "fieldType": "Instant"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "PackingMachineStatus",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

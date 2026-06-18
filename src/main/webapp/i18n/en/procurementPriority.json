@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "procurementPriority": {
+      "home": {
+        "title": "Procurement Priorities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Procurement Priority",
+        "createOrEditLabel": "Create or edit a Procurement Priority",
+        "notFound": "No Procurement Priorities found"
+      },
+      "created": "A new Procurement Priority is created with identifier { param }",
+      "updated": "A Procurement Priority is updated with identifier { param }",
+      "deleted": "A Procurement Priority is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Procurement Priority { id }?"
+      },
+      "detail": {
+        "title": "Procurement Priority"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

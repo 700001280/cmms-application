@@ -1,0 +1,31 @@
+{
+  "cmmsApplicationApp": {
+    "jobConfiguration": {
+      "home": {
+        "title": "Job Configurations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Job Configuration",
+        "createOrEditLabel": "创建或编辑 Job Configuration",
+        "notFound": "No Job Configurations found"
+      },
+      "created": "Job Configuration { param } 创建成功",
+      "updated": "Job Configuration { param } 更新成功",
+      "deleted": "Job Configuration { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Job Configuration { id } 吗？"
+      },
+      "detail": {
+        "title": "Job Configuration"
+      },
+      "id": "ID",
+      "cron": "Cron",
+      "description": "Description",
+      "enable": "Enable",
+      "endDate": "End Date",
+      "jobGroup": "Job Group",
+      "jobName": "Job Name",
+      "jobType": "Job Type",
+      "startDate": "Start Date"
+    }
+  }
+}

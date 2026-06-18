@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "shiftPlan": {
+      "home": {
+        "title": "Shift Plans",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Shift Plan",
+        "createOrEditLabel": "Create or edit a Shift Plan",
+        "notFound": "No Shift Plans found"
+      },
+      "created": "A new Shift Plan is created with identifier { param }",
+      "updated": "A Shift Plan is updated with identifier { param }",
+      "deleted": "A Shift Plan is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Shift Plan { id }?"
+      },
+      "detail": {
+        "title": "Shift Plan"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

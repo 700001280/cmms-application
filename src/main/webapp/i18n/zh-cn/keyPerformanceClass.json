@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceClass": {
+      "home": {
+        "title": "Key Performance Classes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Key Performance Class",
+        "createOrEditLabel": "创建或编辑 Key Performance Class",
+        "notFound": "No Key Performance Classes found"
+      },
+      "created": "Key Performance Class { param } 创建成功",
+      "updated": "Key Performance Class { param } 更新成功",
+      "deleted": "Key Performance Class { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Key Performance Class { id } 吗？"
+      },
+      "detail": {
+        "title": "Key Performance Class"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

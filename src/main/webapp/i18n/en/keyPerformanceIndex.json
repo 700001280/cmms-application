@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceIndex": {
+      "home": {
+        "title": "Key Performance Indices",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Key Performance Index",
+        "createOrEditLabel": "Create or edit a Key Performance Index",
+        "notFound": "No Key Performance Indices found"
+      },
+      "created": "A new Key Performance Index is created with identifier { param }",
+      "updated": "A Key Performance Index is updated with identifier { param }",
+      "deleted": "A Key Performance Index is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Key Performance Index { id }?"
+      },
+      "detail": {
+        "title": "Key Performance Index"
+      },
+      "id": "ID",
+      "denominator": "Denominator",
+      "description": "Description",
+      "memo": "Memo",
+      "kpiMonth": "Kpi Month",
+      "numerator": "Numerator",
+      "performance": "Performance"
+    }
+  }
+}

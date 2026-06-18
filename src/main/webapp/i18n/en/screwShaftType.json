@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "screwShaftType": {
+      "home": {
+        "title": "Screw Shaft Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Screw Shaft Type",
+        "createOrEditLabel": "Create or edit a Screw Shaft Type",
+        "notFound": "No Screw Shaft Types found"
+      },
+      "created": "A new Screw Shaft Type is created with identifier { param }",
+      "updated": "A Screw Shaft Type is updated with identifier { param }",
+      "deleted": "A Screw Shaft Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Screw Shaft Type { id }?"
+      },
+      "detail": {
+        "title": "Screw Shaft Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

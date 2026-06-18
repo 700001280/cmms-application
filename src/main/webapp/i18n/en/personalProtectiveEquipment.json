@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "personalProtectiveEquipment": {
+      "home": {
+        "title": "Personal Protective Equipments",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Personal Protective Equipment",
+        "createOrEditLabel": "Create or edit a Personal Protective Equipment",
+        "notFound": "No Personal Protective Equipments found"
+      },
+      "created": "A new Personal Protective Equipment is created with identifier { param }",
+      "updated": "A Personal Protective Equipment is updated with identifier { param }",
+      "deleted": "A Personal Protective Equipment is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Personal Protective Equipment { id }?"
+      },
+      "detail": {
+        "title": "Personal Protective Equipment"
+      },
+      "id": "ID",
+      "description": "Description",
+      "ppeName": "Ppe Name"
+    }
+  }
+}

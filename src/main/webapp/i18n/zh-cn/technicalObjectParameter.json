@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectParameter": {
+      "home": {
+        "title": "Technical Object Parameters",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Technical Object Parameter",
+        "createOrEditLabel": "创建或编辑 Technical Object Parameter",
+        "notFound": "No Technical Object Parameters found"
+      },
+      "created": "Technical Object Parameter { param } 创建成功",
+      "updated": "Technical Object Parameter { param } 更新成功",
+      "deleted": "Technical Object Parameter { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Technical Object Parameter { id } 吗？"
+      },
+      "detail": {
+        "title": "Technical Object Parameter"
+      },
+      "id": "ID",
+      "parameterName": "Parameter Name",
+      "parameterValue": "Parameter Value"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cmmsApplicationApp": {
+    "materialInventory": {
+      "home": {
+        "title": "Material Inventories",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Material Inventory",
+        "createOrEditLabel": "Create or edit a Material Inventory",
+        "notFound": "No Material Inventories found"
+      },
+      "created": "A new Material Inventory is created with identifier { param }",
+      "updated": "A Material Inventory is updated with identifier { param }",
+      "deleted": "A Material Inventory is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Material Inventory { id }?"
+      },
+      "detail": {
+        "title": "Material Inventory"
+      },
+      "id": "ID",
+      "availableQuantity": "Available Quantity",
+      "avgUnitCost": "Avg Unit Cost",
+      "category": "Category",
+      "code": "Code",
+      "criticalPart": "Critical Part",
+      "generalLedgerAccount": "General Ledger Account",
+      "hazardousMaterial": "Hazardous Material",
+      "instockRequirement": "Instock Requirement",
+      "longDescription": "Long Description",
+      "materialName": "Material Name",
+      "maxLevel": "Max Level",
+      "minLevel": "Min Level",
+      "onOrderQuantity": "On Order Quantity",
+      "purpose": "Purpose",
+      "reOrderPoint": "Re Order Point",
+      "reOrderQuantity": "Re Order Quantity",
+      "reServedQuantity": "Re Served Quantity",
+      "safetyStockQuantity": "Safety Stock Quantity",
+      "shelfLifeDay": "Shelf Life Day",
+      "shortDescription": "Short Description",
+      "stockQuantity": "Stock Quantity",
+      "toOrderQuantity": "To Order Quantity",
+      "totalInstockedQuantity": "Total Instocked Quantity",
+      "totalOutstockedQuantity": "Total Outstocked Quantity",
+      "useLife": "Use Life"
+    }
+  }
+}

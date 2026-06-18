@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "hazardMitigationActivity": {
+      "home": {
+        "title": "Hazard Mitigation Activities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Hazard Mitigation Activity",
+        "createOrEditLabel": "创建或编辑 Hazard Mitigation Activity",
+        "notFound": "No Hazard Mitigation Activities found"
+      },
+      "created": "Hazard Mitigation Activity { param } 创建成功",
+      "updated": "Hazard Mitigation Activity { param } 更新成功",
+      "deleted": "Hazard Mitigation Activity { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Hazard Mitigation Activity { id } 吗？"
+      },
+      "detail": {
+        "title": "Hazard Mitigation Activity"
+      },
+      "id": "ID",
+      "approval": "Approval",
+      "code": "Code",
+      "memo": "Memo",
+      "mitigation": "Mitigation",
+      "template": "Template"
+    }
+  }
+}

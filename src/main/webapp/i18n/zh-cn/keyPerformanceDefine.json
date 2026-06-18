@@ -1,0 +1,32 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceDefine": {
+      "home": {
+        "title": "Key Performance Defines",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Key Performance Define",
+        "createOrEditLabel": "创建或编辑 Key Performance Define",
+        "notFound": "No Key Performance Defines found"
+      },
+      "created": "Key Performance Define { param } 创建成功",
+      "updated": "Key Performance Define { param } 更新成功",
+      "deleted": "Key Performance Define { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Key Performance Define { id } 吗？"
+      },
+      "detail": {
+        "title": "Key Performance Define"
+      },
+      "id": "ID",
+      "dataFrom": "Data From",
+      "dataOwner": "Data Owner",
+      "defineDescription": "Define Description",
+      "monthScoreDefine": "Month Score Define",
+      "percent": "Percent",
+      "performanceWeight": "Performance Weight",
+      "performanceYear": "Performance Year",
+      "serialNumber": "Serial Number",
+      "yearTodayScoreDefine": "Year Today Score Define"
+    }
+  }
+}

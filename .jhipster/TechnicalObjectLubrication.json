@@ -1,0 +1,42 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055529"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "technical_object_lubrication",
+  "fields": [
+    {
+      "fieldName": "cycleOfInterval",
+      "fieldType": "Long",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "cycleOfRuntime",
+      "fieldType": "Long",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "fillINGQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "lubricationPoint",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "TechnicalObjectLubrication",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

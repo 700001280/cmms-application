@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectRegulatoryType": {
+      "home": {
+        "title": "Technical Object Regulatory Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Technical Object Regulatory Type",
+        "createOrEditLabel": "Create or edit a Technical Object Regulatory Type",
+        "notFound": "No Technical Object Regulatory Types found"
+      },
+      "created": "A new Technical Object Regulatory Type is created with identifier { param }",
+      "updated": "A Technical Object Regulatory Type is updated with identifier { param }",
+      "deleted": "A Technical Object Regulatory Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Technical Object Regulatory Type { id }?"
+      },
+      "detail": {
+        "title": "Technical Object Regulatory Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo",
+      "root": "Root"
+    }
+  }
+}

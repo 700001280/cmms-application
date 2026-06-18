@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "shiftPlan": {
+      "home": {
+        "title": "Shift Plans",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Shift Plan",
+        "createOrEditLabel": "创建或编辑 Shift Plan",
+        "notFound": "No Shift Plans found"
+      },
+      "created": "Shift Plan { param } 创建成功",
+      "updated": "Shift Plan { param } 更新成功",
+      "deleted": "Shift Plan { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Shift Plan { id } 吗？"
+      },
+      "detail": {
+        "title": "Shift Plan"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

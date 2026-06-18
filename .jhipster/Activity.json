@@ -1,0 +1,110 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055637"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "activity",
+  "fields": [
+    {
+      "fieldName": "activityNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "actualCompleteDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "actualStartDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "512"
+    },
+    {
+      "fieldName": "downtimeHours",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "durationHours",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "interim",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "laborHours",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "memo",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "online",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "originalPicture",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "planCompleteDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "planStartDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "product",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "qualityQuantity",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "resultPicture",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "runtime",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "submitDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "userComment",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "userRate",
+      "fieldType": "Integer"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "Activity",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

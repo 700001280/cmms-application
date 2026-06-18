@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "positionRole": {
+      "home": {
+        "title": "Position Roles",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Position Role",
+        "createOrEditLabel": "Create or edit a Position Role",
+        "notFound": "No Position Roles found"
+      },
+      "created": "A new Position Role is created with identifier { param }",
+      "updated": "A Position Role is updated with identifier { param }",
+      "deleted": "A Position Role is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Position Role { id }?"
+      },
+      "detail": {
+        "title": "Position Role"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "jobTitle": "Job Title"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "measuringPoint": {
+      "home": {
+        "title": "Measuring Points",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Measuring Point",
+        "createOrEditLabel": "创建或编辑 Measuring Point",
+        "notFound": "No Measuring Points found"
+      },
+      "created": "Measuring Point { param } 创建成功",
+      "updated": "Measuring Point { param } 更新成功",
+      "deleted": "Measuring Point { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Measuring Point { id } 吗？"
+      },
+      "detail": {
+        "title": "Measuring Point"
+      },
+      "id": "ID",
+      "description": "Description",
+      "location": "Location",
+      "tag": "Tag"
+    }
+  }
+}

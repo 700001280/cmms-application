@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "objectFailureInformation": {
+      "home": {
+        "title": "Object Failure Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Object Failure Information",
+        "createOrEditLabel": "Create or edit a Object Failure Information",
+        "notFound": "No Object Failure Informations found"
+      },
+      "created": "A new Object Failure Information is created with identifier { param }",
+      "updated": "A Object Failure Information is updated with identifier { param }",
+      "deleted": "A Object Failure Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Object Failure Information { id }?"
+      },
+      "detail": {
+        "title": "Object Failure Information"
+      },
+      "id": "ID",
+      "directCause": "Direct Cause",
+      "influence": "Influence",
+      "rootCause": "Root Cause",
+      "solution": "Solution",
+      "suggestion": "Suggestion"
+    }
+  }
+}

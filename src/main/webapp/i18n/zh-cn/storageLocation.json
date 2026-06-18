@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "storageLocation": {
+      "home": {
+        "title": "Storage Locations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Storage Location",
+        "createOrEditLabel": "创建或编辑 Storage Location",
+        "notFound": "No Storage Locations found"
+      },
+      "created": "Storage Location { param } 创建成功",
+      "updated": "Storage Location { param } 更新成功",
+      "deleted": "Storage Location { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Storage Location { id } 吗？"
+      },
+      "detail": {
+        "title": "Storage Location"
+      },
+      "id": "ID",
+      "description": "Description",
+      "location": "Location"
+    }
+  }
+}

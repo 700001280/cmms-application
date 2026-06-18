@@ -1,0 +1,30 @@
+{
+  "cmmsApplicationApp": {
+    "lotoConfigurationInformation": {
+      "home": {
+        "title": "Loto Configuration Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Loto Configuration Information",
+        "createOrEditLabel": "Create or edit a Loto Configuration Information",
+        "notFound": "No Loto Configuration Informations found"
+      },
+      "created": "A new Loto Configuration Information is created with identifier { param }",
+      "updated": "A Loto Configuration Information is updated with identifier { param }",
+      "deleted": "A Loto Configuration Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Loto Configuration Information { id }?"
+      },
+      "detail": {
+        "title": "Loto Configuration Information"
+      },
+      "id": "ID",
+      "lotoCountReminder": "Loto Count Reminder",
+      "lotoExecution": "Loto Execution",
+      "preparation": "Preparation",
+      "restorationEnergySource": "Restoration Energy Source",
+      "safetyReminder": "Safety Reminder",
+      "shutdown": "Shutdown",
+      "title": "Title"
+    }
+  }
+}

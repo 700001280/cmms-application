@@ -1,0 +1,35 @@
+{
+  "cmmsApplicationApp": {
+    "fixedAsset": {
+      "home": {
+        "title": "Fixed Assets",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Fixed Asset",
+        "createOrEditLabel": "Create or edit a Fixed Asset",
+        "notFound": "No Fixed Assets found"
+      },
+      "created": "A new Fixed Asset is created with identifier { param }",
+      "updated": "A Fixed Asset is updated with identifier { param }",
+      "deleted": "A Fixed Asset is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Fixed Asset { id }?"
+      },
+      "detail": {
+        "title": "Fixed Asset"
+      },
+      "id": "ID",
+      "acquiredDate": "Acquired Date",
+      "assetCode": "Asset Code",
+      "capitalizedDate": "Capitalized Date",
+      "capitalizedValue": "Capitalized Value",
+      "depreciationRate": "Depreciation Rate",
+      "depreciationStartDate": "Depreciation Start Date",
+      "depreciationYear": "Depreciation Year",
+      "description": "Description",
+      "disposedDate": "Disposed Date",
+      "localDescription": "Local Description",
+      "memo": "Memo",
+      "projectNumber": "Project Number"
+    }
+  }
+}

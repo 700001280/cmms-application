@@ -1,0 +1,69 @@
+{
+  "cmmsApplicationApp": {
+    "specialEquipment": {
+      "home": {
+        "title": "Special Equipments",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Special Equipment",
+        "createOrEditLabel": "创建或编辑 Special Equipment",
+        "notFound": "No Special Equipments found"
+      },
+      "created": "Special Equipment { param } 创建成功",
+      "updated": "Special Equipment { param } 更新成功",
+      "deleted": "Special Equipment { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Special Equipment { id } 吗？"
+      },
+      "detail": {
+        "title": "Special Equipment"
+      },
+      "id": "ID",
+      "buildDate": "Build Date",
+      "buildUnitName": "Build Unit Name",
+      "buildUnitUnitCode": "Build Unit Unit Code",
+      "unitName": "Unit Name",
+      "desUseDate": "Des Use Date",
+      "designDate": "Design Date",
+      "designUnitCode": "Design Unit Code",
+      "designUnitName": "Design Unit Name",
+      "disposedDate": "Disposed Date",
+      "equipmentCategory": "Equipment Category",
+      "equipmentCode": "Equipment Code",
+      "equipmentName": "Equipment Name",
+      "equipmentRegCode": "Equipment Reg Code",
+      "equipmentRetCode": "Equipment Ret Code",
+      "equipmentStatus": "Equipment Status",
+      "equipmentType": "Equipment Type",
+      "equipmentVariety": "Equipment Variety",
+      "insDate": "Ins Date",
+      "insOrg": "Ins Org",
+      "insOrgName": "Ins Org Name",
+      "insOrgNum": "Ins Org Num",
+      "insOrgUnitCode": "Ins Org Unit Code",
+      "insRepNum": "Ins Rep Num",
+      "manDate": "Man Date",
+      "manUnitCode": "Man Unit Code",
+      "manUnitName": "Man Unit Name",
+      "memo": "Memo",
+      "mnuInsOrgUnitCode": "Mnu Ins Org Unit Code",
+      "onServiceDate": "On Service Date",
+      "proUnitCode": "Pro Unit Code",
+      "prodNum": "Prod Num",
+      "repUnitDate": "Rep Unit Date",
+      "repUnitName": "Rep Unit Name",
+      "safetyLevel": "Safety Level",
+      "testLicNum": "Test Lic Num",
+      "testUnitCode": "Test Unit Code",
+      "testUnitName": "Test Unit Name",
+      "typeSpec": "Type Spec",
+      "useDate": "Use Date",
+      "useRegNum": "Use Reg Num",
+      "useStatus": "Use Status",
+      "useStatusUpdate": "Use Status Update",
+      "useUnitAddr": "Use Unit Addr",
+      "useUnitCode": "Use Unit Code",
+      "useUnitNum": "Use Unit Num",
+      "useUnitSiteAddr": "Use Unit Site Addr"
+    }
+  }
+}

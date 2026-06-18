@@ -1,0 +1,50 @@
+{
+  "cmmsApplicationApp": {
+    "equipment": {
+      "home": {
+        "title": "Equipment",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Equipment",
+        "createOrEditLabel": "Create or edit a Equipment",
+        "notFound": "No Equipment found"
+      },
+      "created": "A new Equipment is created with identifier { param }",
+      "updated": "A Equipment is updated with identifier { param }",
+      "deleted": "A Equipment is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Equipment { id }?"
+      },
+      "detail": {
+        "title": "Equipment"
+      },
+      "id": "ID",
+      "acquiredDate": "Acquired Date",
+      "constTypeMaterial": "Const Type Material",
+      "description": "Description",
+      "dimension": "Dimension",
+      "disposedDate": "Disposed Date",
+      "drawingNumber": "Drawing Number",
+      "ehssCritical": "Ehss Critical",
+      "equipmentStatus": "Equipment Status",
+      "grossWeight": "Gross Weight",
+      "localDescription": "Local Description",
+      "maintCost": "Maint Cost",
+      "maintLaborCost": "Maint Labor Cost",
+      "maintLaborHours": "Maint Labor Hours",
+      "maintMaterialCost": "Maint Material Cost",
+      "manufactureDate": "Manufacture Date",
+      "memo": "Memo",
+      "modelNUmber": "Model N Umber",
+      "onServiceDate": "On Service Date",
+      "partNumber": "Part Number",
+      "regulatory": "Regulatory",
+      "rollupCost": "Rollup Cost",
+      "safetyStock": "Safety Stock",
+      "serialNumber": "Serial Number",
+      "setSize": "Set Size",
+      "tag": "Tag",
+      "warrantyEndDate": "Warranty End Date",
+      "warrantyStartDate": "Warranty Start Date"
+    }
+  }
+}

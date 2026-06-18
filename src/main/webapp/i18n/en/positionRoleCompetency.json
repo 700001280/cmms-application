@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "positionRoleCompetency": {
+      "home": {
+        "title": "Position Role Competencies",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Position Role Competency",
+        "createOrEditLabel": "Create or edit a Position Role Competency",
+        "notFound": "No Position Role Competencies found"
+      },
+      "created": "A new Position Role Competency is created with identifier { param }",
+      "updated": "A Position Role Competency is updated with identifier { param }",
+      "deleted": "A Position Role Competency is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Position Role Competency { id }?"
+      },
+      "detail": {
+        "title": "Position Role Competency"
+      },
+      "id": "ID",
+      "description": "Description",
+      "topic": "Topic"
+    }
+  }
+}

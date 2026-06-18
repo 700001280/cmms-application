@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "operationRelationship": {
+      "home": {
+        "title": "Operation Relationships",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Operation Relationship",
+        "createOrEditLabel": "Create or edit a Operation Relationship",
+        "notFound": "No Operation Relationships found"
+      },
+      "created": "A new Operation Relationship is created with identifier { param }",
+      "updated": "A Operation Relationship is updated with identifier { param }",
+      "deleted": "A Operation Relationship is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Operation Relationship { id }?"
+      },
+      "detail": {
+        "title": "Operation Relationship"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

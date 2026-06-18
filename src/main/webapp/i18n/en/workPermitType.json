@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "workPermitType": {
+      "home": {
+        "title": "Work Permit Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Work Permit Type",
+        "createOrEditLabel": "Create or edit a Work Permit Type",
+        "notFound": "No Work Permit Types found"
+      },
+      "created": "A new Work Permit Type is created with identifier { param }",
+      "updated": "A Work Permit Type is updated with identifier { param }",
+      "deleted": "A Work Permit Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Work Permit Type { id }?"
+      },
+      "detail": {
+        "title": "Work Permit Type"
+      },
+      "id": "ID",
+      "description": "Description",
+      "workPermitName": "Work Permit Name"
+    }
+  }
+}

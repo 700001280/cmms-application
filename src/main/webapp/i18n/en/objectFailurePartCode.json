@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "objectFailurePartCode": {
+      "home": {
+        "title": "Object Failure Part Codes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Object Failure Part Code",
+        "createOrEditLabel": "Create or edit a Object Failure Part Code",
+        "notFound": "No Object Failure Part Codes found"
+      },
+      "created": "A new Object Failure Part Code is created with identifier { param }",
+      "updated": "A Object Failure Part Code is updated with identifier { param }",
+      "deleted": "A Object Failure Part Code is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Object Failure Part Code { id }?"
+      },
+      "detail": {
+        "title": "Object Failure Part Code"
+      },
+      "id": "ID",
+      "codegroup": "Codegroup",
+      "codeGroupDescription": "Code Group Description",
+      "partCode": "Part Code",
+      "partCodeDescription": "Part Code Description"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "cmmsApplicationApp": {
+    "jobConfiguration": {
+      "home": {
+        "title": "Job Configurations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Job Configuration",
+        "createOrEditLabel": "Create or edit a Job Configuration",
+        "notFound": "No Job Configurations found"
+      },
+      "created": "A new Job Configuration is created with identifier { param }",
+      "updated": "A Job Configuration is updated with identifier { param }",
+      "deleted": "A Job Configuration is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Job Configuration { id }?"
+      },
+      "detail": {
+        "title": "Job Configuration"
+      },
+      "id": "ID",
+      "cron": "Cron",
+      "description": "Description",
+      "enable": "Enable",
+      "endDate": "End Date",
+      "jobGroup": "Job Group",
+      "jobName": "Job Name",
+      "jobType": "Job Type",
+      "startDate": "Start Date"
+    }
+  }
+}

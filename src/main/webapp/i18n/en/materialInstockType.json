@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "materialInstockType": {
+      "home": {
+        "title": "Material Instock Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Material Instock Type",
+        "createOrEditLabel": "Create or edit a Material Instock Type",
+        "notFound": "No Material Instock Types found"
+      },
+      "created": "A new Material Instock Type is created with identifier { param }",
+      "updated": "A Material Instock Type is updated with identifier { param }",
+      "deleted": "A Material Instock Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Material Instock Type { id }?"
+      },
+      "detail": {
+        "title": "Material Instock Type"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "processMedium": {
+      "home": {
+        "title": "Process Mediums",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Process Medium",
+        "createOrEditLabel": "创建或编辑 Process Medium",
+        "notFound": "No Process Mediums found"
+      },
+      "created": "Process Medium { param } 创建成功",
+      "updated": "Process Medium { param } 更新成功",
+      "deleted": "Process Medium { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Process Medium { id } 吗？"
+      },
+      "detail": {
+        "title": "Process Medium"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "qualityDandleType": {
+      "home": {
+        "title": "Quality Dandle Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Quality Dandle Type",
+        "createOrEditLabel": "创建或编辑 Quality Dandle Type",
+        "notFound": "No Quality Dandle Types found"
+      },
+      "created": "Quality Dandle Type { param } 创建成功",
+      "updated": "Quality Dandle Type { param } 更新成功",
+      "deleted": "Quality Dandle Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Quality Dandle Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Quality Dandle Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

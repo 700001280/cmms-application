@@ -1,0 +1,30 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055559"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "material_outstock_information",
+  "fields": [
+    {
+      "fieldName": "memo",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "outstockDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "quantity",
+      "fieldType": "BigDecimal"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "MaterialOutstockInformation",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

@@ -1,0 +1,32 @@
+{
+  "cmmsApplicationApp": {
+    "reportMailConfiguration": {
+      "home": {
+        "title": "Report Mail Configurations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Report Mail Configuration",
+        "createOrEditLabel": "Create or edit a Report Mail Configuration",
+        "notFound": "No Report Mail Configurations found"
+      },
+      "created": "A new Report Mail Configuration is created with identifier { param }",
+      "updated": "A Report Mail Configuration is updated with identifier { param }",
+      "deleted": "A Report Mail Configuration is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Report Mail Configuration { id }?"
+      },
+      "detail": {
+        "title": "Report Mail Configuration"
+      },
+      "id": "ID",
+      "attachReport": "Attach Report",
+      "classname": "Classname",
+      "description": "Description",
+      "parameters": "Parameters",
+      "sqlQuery": "Sql Query",
+      "subreport": "Subreport",
+      "subreportClass": "Subreport Class",
+      "template": "Template",
+      "title": "Title"
+    }
+  }
+}

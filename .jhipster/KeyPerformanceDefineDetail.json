@@ -1,0 +1,33 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055546"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "key_performance_define_detail",
+  "fields": [
+    {
+      "fieldName": "performance",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "rate",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "score",
+      "fieldType": "Integer",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "KeyPerformanceDefineDetail",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

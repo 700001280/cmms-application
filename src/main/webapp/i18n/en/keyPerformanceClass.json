@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceClass": {
+      "home": {
+        "title": "Key Performance Classes",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Key Performance Class",
+        "createOrEditLabel": "Create or edit a Key Performance Class",
+        "notFound": "No Key Performance Classes found"
+      },
+      "created": "A new Key Performance Class is created with identifier { param }",
+      "updated": "A Key Performance Class is updated with identifier { param }",
+      "deleted": "A Key Performance Class is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Key Performance Class { id }?"
+      },
+      "detail": {
+        "title": "Key Performance Class"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

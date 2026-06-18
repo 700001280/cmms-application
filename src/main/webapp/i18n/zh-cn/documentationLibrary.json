@@ -1,0 +1,48 @@
+{
+  "cmmsApplicationApp": {
+    "documentationLibrary": {
+      "home": {
+        "title": "Documentation Libraries",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Documentation Library",
+        "createOrEditLabel": "创建或编辑 Documentation Library",
+        "notFound": "No Documentation Libraries found"
+      },
+      "created": "Documentation Library { param } 创建成功",
+      "updated": "Documentation Library { param } 更新成功",
+      "deleted": "Documentation Library { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Documentation Library { id } 吗？"
+      },
+      "detail": {
+        "title": "Documentation Library"
+      },
+      "id": "ID",
+      "author": "Author",
+      "code": "Code",
+      "copyQuantity": "Copy Quantity",
+      "edition": "Edition",
+      "editionDate": "Edition Date",
+      "expirationDate": "Expiration Date",
+      "filename": "Filename",
+      "filepath": "Filepath",
+      "filetype": "Filetype",
+      "isbn": "Isbn",
+      "lastModified": "Last Modified",
+      "length": "Length",
+      "location": "Location",
+      "md5code": "Md 5 Code",
+      "nextAuditDate": "Next Audit Date",
+      "originalFileName": "Original File Name",
+      "publisher": "Publisher",
+      "registrationDate": "Registration Date",
+      "shaValue": "Sha Value",
+      "subSeriesNumber": "Sub Series Number",
+      "subSeriesTitle": "Sub Series Title",
+      "subTitle": "Sub Title",
+      "title": "Title",
+      "uploadDate": "Upload Date",
+      "url": "Url"
+    }
+  }
+}

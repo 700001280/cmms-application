@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "procurementPriority": {
+      "home": {
+        "title": "Procurement Priorities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Procurement Priority",
+        "createOrEditLabel": "创建或编辑 Procurement Priority",
+        "notFound": "No Procurement Priorities found"
+      },
+      "created": "Procurement Priority { param } 创建成功",
+      "updated": "Procurement Priority { param } 更新成功",
+      "deleted": "Procurement Priority { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Procurement Priority { id } 吗？"
+      },
+      "detail": {
+        "title": "Procurement Priority"
+      },
+      "id": "ID",
+      "description": "Description",
+      "type": "Type"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "cmmsApplicationApp": {
+    "lotoSourceDetail": {
+      "home": {
+        "title": "Loto Source Details",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Loto Source Detail",
+        "createOrEditLabel": "创建或编辑 Loto Source Detail",
+        "notFound": "No Loto Source Details found"
+      },
+      "created": "Loto Source Detail { param } 创建成功",
+      "updated": "Loto Source Detail { param } 更新成功",
+      "deleted": "Loto Source Detail { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Loto Source Detail { id } 吗？"
+      },
+      "detail": {
+        "title": "Loto Source Detail"
+      },
+      "id": "ID",
+      "dimension": "Dimension",
+      "isolatePointTag": "Isolate Point Tag",
+      "location": "Location",
+      "method": "Method",
+      "note": "Note",
+      "oldSourceTag": "Old Source Tag",
+      "releaseEnergy": "Release Energy",
+      "returnServiceOrder": "Return Service Order",
+      "verification": "Verification"
+    }
+  }
+}

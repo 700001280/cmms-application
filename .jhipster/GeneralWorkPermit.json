@@ -1,0 +1,46 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055642"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "general_work_permit",
+  "fields": [
+    {
+      "fieldName": "approval",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "code",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "memo",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "planFinishTime",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "planStartTime",
+      "fieldType": "Instant"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "GeneralWorkPermit",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

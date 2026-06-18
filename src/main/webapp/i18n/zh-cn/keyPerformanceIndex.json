@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceIndex": {
+      "home": {
+        "title": "Key Performance Indices",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Key Performance Index",
+        "createOrEditLabel": "创建或编辑 Key Performance Index",
+        "notFound": "No Key Performance Indices found"
+      },
+      "created": "Key Performance Index { param } 创建成功",
+      "updated": "Key Performance Index { param } 更新成功",
+      "deleted": "Key Performance Index { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Key Performance Index { id } 吗？"
+      },
+      "detail": {
+        "title": "Key Performance Index"
+      },
+      "id": "ID",
+      "denominator": "Denominator",
+      "description": "Description",
+      "memo": "Memo",
+      "kpiMonth": "Kpi Month",
+      "numerator": "Numerator",
+      "performance": "Performance"
+    }
+  }
+}

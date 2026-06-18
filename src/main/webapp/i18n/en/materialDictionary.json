@@ -1,0 +1,34 @@
+{
+  "cmmsApplicationApp": {
+    "materialDictionary": {
+      "home": {
+        "title": "Material Dictionaries",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Material Dictionary",
+        "createOrEditLabel": "Create or edit a Material Dictionary",
+        "notFound": "No Material Dictionaries found"
+      },
+      "created": "A new Material Dictionary is created with identifier { param }",
+      "updated": "A Material Dictionary is updated with identifier { param }",
+      "deleted": "A Material Dictionary is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Material Dictionary { id }?"
+      },
+      "detail": {
+        "title": "Material Dictionary"
+      },
+      "id": "ID",
+      "classAbbrivaition": "Class Abbrivaition",
+      "classDefinition": "Class Definition",
+      "directMaterial": "Direct Material",
+      "itemRef": "Item Ref",
+      "mandatoryInd": "Mandatory Ind",
+      "materialClass": "Material Class",
+      "podSeq": "Pod Seq",
+      "property": "Property",
+      "propertyAbbreviation": "Property Abbreviation",
+      "propertyDefinition": "Property Definition",
+      "sfdSeq": "Sfd Seq"
+    }
+  }
+}

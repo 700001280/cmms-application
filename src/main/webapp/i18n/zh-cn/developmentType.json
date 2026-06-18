@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "developmentType": {
+      "home": {
+        "title": "Development Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Development Type",
+        "createOrEditLabel": "创建或编辑 Development Type",
+        "notFound": "No Development Types found"
+      },
+      "created": "Development Type { param } 创建成功",
+      "updated": "Development Type { param } 更新成功",
+      "deleted": "Development Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Development Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Development Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

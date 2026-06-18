@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "productInformation": {
+      "home": {
+        "title": "Product Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Product Information",
+        "createOrEditLabel": "Create or edit a Product Information",
+        "notFound": "No Product Informations found"
+      },
+      "created": "A new Product Information is created with identifier { param }",
+      "updated": "A Product Information is updated with identifier { param }",
+      "deleted": "A Product Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Product Information { id }?"
+      },
+      "detail": {
+        "title": "Product Information"
+      },
+      "id": "ID",
+      "color": "Color",
+      "description": "Description",
+      "grade": "Grade",
+      "materialCode": "Material Code"
+    }
+  }
+}

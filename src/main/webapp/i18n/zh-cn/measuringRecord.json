@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "measuringRecord": {
+      "home": {
+        "title": "Measuring Records",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Measuring Record",
+        "createOrEditLabel": "创建或编辑 Measuring Record",
+        "notFound": "No Measuring Records found"
+      },
+      "created": "Measuring Record { param } 创建成功",
+      "updated": "Measuring Record { param } 更新成功",
+      "deleted": "Measuring Record { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Measuring Record { id } 吗？"
+      },
+      "detail": {
+        "title": "Measuring Record"
+      },
+      "id": "ID",
+      "booleanValue": "Boolean Value",
+      "description": "Description",
+      "floatValue": "Float Value",
+      "measuringDate": "Measuring Date",
+      "newInstrument": "New Instrument",
+      "stringValue": "String Value"
+    }
+  }
+}

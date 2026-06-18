@@ -1,0 +1,34 @@
+{
+  "cmmsApplicationApp": {
+    "materialDictionary": {
+      "home": {
+        "title": "Material Dictionaries",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Material Dictionary",
+        "createOrEditLabel": "创建或编辑 Material Dictionary",
+        "notFound": "No Material Dictionaries found"
+      },
+      "created": "Material Dictionary { param } 创建成功",
+      "updated": "Material Dictionary { param } 更新成功",
+      "deleted": "Material Dictionary { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Material Dictionary { id } 吗？"
+      },
+      "detail": {
+        "title": "Material Dictionary"
+      },
+      "id": "ID",
+      "classAbbrivaition": "Class Abbrivaition",
+      "classDefinition": "Class Definition",
+      "directMaterial": "Direct Material",
+      "itemRef": "Item Ref",
+      "mandatoryInd": "Mandatory Ind",
+      "materialClass": "Material Class",
+      "podSeq": "Pod Seq",
+      "property": "Property",
+      "propertyAbbreviation": "Property Abbreviation",
+      "propertyDefinition": "Property Definition",
+      "sfdSeq": "Sfd Seq"
+    }
+  }
+}

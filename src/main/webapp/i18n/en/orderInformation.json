@@ -1,0 +1,37 @@
+{
+  "cmmsApplicationApp": {
+    "orderInformation": {
+      "home": {
+        "title": "Order Informations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Order Information",
+        "createOrEditLabel": "Create or edit a Order Information",
+        "notFound": "No Order Informations found"
+      },
+      "created": "A new Order Information is created with identifier { param }",
+      "updated": "A Order Information is updated with identifier { param }",
+      "deleted": "A Order Information is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Order Information { id }?"
+      },
+      "detail": {
+        "title": "Order Information"
+      },
+      "id": "ID",
+      "barcodeMessage": "Barcode Message",
+      "color": "Color",
+      "grade": "Grade",
+      "labelTemplate": "Label Template",
+      "labelUrl": "Label Url",
+      "mrpController": "Mrp Controller",
+      "processOrder": "Process Order",
+      "productBatch": "Product Batch",
+      "productMaterial": "Product Material",
+      "productMaterialDesc": "Product Material Desc",
+      "quantity": "Quantity",
+      "recipeGroup": "Recipe Group",
+      "recipeGroupDesc": "Recipe Group Desc",
+      "uom": "Uom"
+    }
+  }
+}

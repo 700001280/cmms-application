@@ -1,0 +1,31 @@
+{
+  "cmmsApplicationApp": {
+    "preventiveMaintenanceDetail": {
+      "home": {
+        "title": "Preventive Maintenance Details",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Preventive Maintenance Detail",
+        "createOrEditLabel": "Create or edit a Preventive Maintenance Detail",
+        "notFound": "No Preventive Maintenance Details found"
+      },
+      "created": "A new Preventive Maintenance Detail is created with identifier { param }",
+      "updated": "A Preventive Maintenance Detail is updated with identifier { param }",
+      "deleted": "A Preventive Maintenance Detail is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Preventive Maintenance Detail { id }?"
+      },
+      "detail": {
+        "title": "Preventive Maintenance Detail"
+      },
+      "id": "ID",
+      "baseRuntime": "Base Runtime",
+      "description": "Description",
+      "method": "Method",
+      "runtimeCycle": "Runtime Cycle",
+      "serialNumber": "Serial Number",
+      "singleCycle": "Single Cycle",
+      "standard": "Standard",
+      "tool": "Tool"
+    }
+  }
+}

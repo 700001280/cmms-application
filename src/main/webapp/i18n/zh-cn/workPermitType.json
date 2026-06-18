@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "workPermitType": {
+      "home": {
+        "title": "Work Permit Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Work Permit Type",
+        "createOrEditLabel": "创建或编辑 Work Permit Type",
+        "notFound": "No Work Permit Types found"
+      },
+      "created": "Work Permit Type { param } 创建成功",
+      "updated": "Work Permit Type { param } 更新成功",
+      "deleted": "Work Permit Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Work Permit Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Work Permit Type"
+      },
+      "id": "ID",
+      "description": "Description",
+      "workPermitName": "Work Permit Name"
+    }
+  }
+}

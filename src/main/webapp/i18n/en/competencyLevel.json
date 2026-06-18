@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "competencyLevel": {
+      "home": {
+        "title": "Competency Levels",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Competency Level",
+        "createOrEditLabel": "Create or edit a Competency Level",
+        "notFound": "No Competency Levels found"
+      },
+      "created": "A new Competency Level is created with identifier { param }",
+      "updated": "A Competency Level is updated with identifier { param }",
+      "deleted": "A Competency Level is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Competency Level { id }?"
+      },
+      "detail": {
+        "title": "Competency Level"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "level": "Level"
+    }
+  }
+}

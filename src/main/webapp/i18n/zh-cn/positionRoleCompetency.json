@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "positionRoleCompetency": {
+      "home": {
+        "title": "Position Role Competencies",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Position Role Competency",
+        "createOrEditLabel": "创建或编辑 Position Role Competency",
+        "notFound": "No Position Role Competencies found"
+      },
+      "created": "Position Role Competency { param } 创建成功",
+      "updated": "Position Role Competency { param } 更新成功",
+      "deleted": "Position Role Competency { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Position Role Competency { id } 吗？"
+      },
+      "detail": {
+        "title": "Position Role Competency"
+      },
+      "id": "ID",
+      "description": "Description",
+      "topic": "Topic"
+    }
+  }
+}

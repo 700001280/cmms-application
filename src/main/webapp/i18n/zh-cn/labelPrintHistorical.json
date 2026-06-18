@@ -1,0 +1,40 @@
+{
+  "cmmsApplicationApp": {
+    "labelPrintHistorical": {
+      "home": {
+        "title": "Label Print Historicals",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Label Print Historical",
+        "createOrEditLabel": "创建或编辑 Label Print Historical",
+        "notFound": "No Label Print Historicals found"
+      },
+      "created": "Label Print Historical { param } 创建成功",
+      "updated": "Label Print Historical { param } 更新成功",
+      "deleted": "Label Print Historical { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Label Print Historical { id } 吗？"
+      },
+      "detail": {
+        "title": "Label Print Historical"
+      },
+      "id": "ID",
+      "mrpController": "Mrp Controller",
+      "barcodeMessage": "Barcode Message",
+      "color": "Color",
+      "createdBy": "Created By",
+      "createdDate": "Created Date",
+      "grade": "Grade",
+      "labelText": "Label Text",
+      "lastModifiedBy": "Last Modified By",
+      "lastModifiedDate": "Last Modified Date",
+      "processOrder": "Process Order",
+      "productBatch": "Product Batch",
+      "productMaterial": "Product Material",
+      "productMaterialDesc": "Product Material Desc",
+      "recipeGroup": "Recipe Group",
+      "recipeGroupDesc": "Recipe Group Desc",
+      "serialNumber": "Serial Number",
+      "sublotNumber": "Sublot Number"
+    }
+  }
+}

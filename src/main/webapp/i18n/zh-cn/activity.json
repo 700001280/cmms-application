@@ -1,0 +1,43 @@
+{
+  "cmmsApplicationApp": {
+    "activity": {
+      "home": {
+        "title": "Activities",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Activity",
+        "createOrEditLabel": "创建或编辑 Activity",
+        "notFound": "No Activities found"
+      },
+      "created": "Activity { param } 创建成功",
+      "updated": "Activity { param } 更新成功",
+      "deleted": "Activity { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Activity { id } 吗？"
+      },
+      "detail": {
+        "title": "Activity"
+      },
+      "id": "ID",
+      "activityNumber": "Activity Number",
+      "actualCompleteDate": "Actual Complete Date",
+      "actualStartDate": "Actual Start Date",
+      "description": "Description",
+      "downtimeHours": "Downtime Hours",
+      "durationHours": "Duration Hours",
+      "interim": "Interim",
+      "laborHours": "Labor Hours",
+      "memo": "Memo",
+      "online": "Online",
+      "originalPicture": "Original Picture",
+      "planCompleteDate": "Plan Complete Date",
+      "planStartDate": "Plan Start Date",
+      "product": "Product",
+      "qualityQuantity": "Quality Quantity",
+      "resultPicture": "Result Picture",
+      "runtime": "Runtime",
+      "submitDate": "Submit Date",
+      "userComment": "User Comment",
+      "userRate": "User Rate"
+    }
+  }
+}

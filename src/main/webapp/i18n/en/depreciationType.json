@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "depreciationType": {
+      "home": {
+        "title": "Depreciation Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Depreciation Type",
+        "createOrEditLabel": "Create or edit a Depreciation Type",
+        "notFound": "No Depreciation Types found"
+      },
+      "created": "A new Depreciation Type is created with identifier { param }",
+      "updated": "A Depreciation Type is updated with identifier { param }",
+      "deleted": "A Depreciation Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Depreciation Type { id }?"
+      },
+      "detail": {
+        "title": "Depreciation Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

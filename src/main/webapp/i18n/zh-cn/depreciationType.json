@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "depreciationType": {
+      "home": {
+        "title": "Depreciation Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Depreciation Type",
+        "createOrEditLabel": "创建或编辑 Depreciation Type",
+        "notFound": "No Depreciation Types found"
+      },
+      "created": "Depreciation Type { param } 创建成功",
+      "updated": "Depreciation Type { param } 更新成功",
+      "deleted": "Depreciation Type { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Depreciation Type { id } 吗？"
+      },
+      "detail": {
+        "title": "Depreciation Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

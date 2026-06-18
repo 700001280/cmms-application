@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "developmentType": {
+      "home": {
+        "title": "Development Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Development Type",
+        "createOrEditLabel": "Create or edit a Development Type",
+        "notFound": "No Development Types found"
+      },
+      "created": "A new Development Type is created with identifier { param }",
+      "updated": "A Development Type is updated with identifier { param }",
+      "deleted": "A Development Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Development Type { id }?"
+      },
+      "detail": {
+        "title": "Development Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo"
+    }
+  }
+}

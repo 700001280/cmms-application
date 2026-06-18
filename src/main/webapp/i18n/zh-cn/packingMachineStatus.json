@@ -1,0 +1,41 @@
+{
+  "cmmsApplicationApp": {
+    "packingMachineStatus": {
+      "home": {
+        "title": "Packing Machine Statuses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Packing Machine Status",
+        "createOrEditLabel": "创建或编辑 Packing Machine Status",
+        "notFound": "No Packing Machine Statuses found"
+      },
+      "created": "Packing Machine Status { param } 创建成功",
+      "updated": "Packing Machine Status { param } 更新成功",
+      "deleted": "Packing Machine Status { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Packing Machine Status { id } 吗？"
+      },
+      "detail": {
+        "title": "Packing Machine Status"
+      },
+      "id": "ID",
+      "createdBy": "Created By",
+      "createdDate": "Created Date",
+      "ffsOneInLineFive": "Ffs One In Line Five",
+      "ffsOneInLineFour": "Ffs One In Line Four",
+      "ffsOneInLineOne": "Ffs One In Line One",
+      "ffsOneInLineThree": "Ffs One In Line Three",
+      "ffsOneInLineTwo": "Ffs One In Line Two",
+      "ffsOneOperation": "Ffs One Operation",
+      "ffsOneReady": "Ffs One Ready",
+      "ffsTwoInLineFive": "Ffs Two In Line Five",
+      "ffsTwoInLineFour": "Ffs Two In Line Four",
+      "ffsTwoInLineOne": "Ffs Two In Line One",
+      "ffsTwoInLineThree": "Ffs Two In Line Three",
+      "ffsTwoInLineTwo": "Ffs Two In Line Two",
+      "ffsTwoOperation": "Ffs Two Operation",
+      "ffsTwoReady": "Ffs Two Ready",
+      "lastModifiedBy": "Last Modified By",
+      "lastModifiedDate": "Last Modified Date"
+    }
+  }
+}

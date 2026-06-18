@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "archiveType": {
+      "home": {
+        "title": "Archive Types",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Archive Type",
+        "createOrEditLabel": "Create or edit a Archive Type",
+        "notFound": "No Archive Types found"
+      },
+      "created": "A new Archive Type is created with identifier { param }",
+      "updated": "A Archive Type is updated with identifier { param }",
+      "deleted": "A Archive Type is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Archive Type { id }?"
+      },
+      "detail": {
+        "title": "Archive Type"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "jobSafetyAnalysis": {
+      "home": {
+        "title": "Job Safety Analyses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Job Safety Analysis",
+        "createOrEditLabel": "创建或编辑 Job Safety Analysis",
+        "notFound": "No Job Safety Analyses found"
+      },
+      "created": "Job Safety Analysis { param } 创建成功",
+      "updated": "Job Safety Analysis { param } 更新成功",
+      "deleted": "Job Safety Analysis { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Job Safety Analysis { id } 吗？"
+      },
+      "detail": {
+        "title": "Job Safety Analysis"
+      },
+      "id": "ID",
+      "approval": "Approval",
+      "code": "Code",
+      "memo": "Memo",
+      "stepDescription": "Step Description",
+      "template": "Template"
+    }
+  }
+}

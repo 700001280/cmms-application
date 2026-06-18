@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "generalWorkPermit": {
+      "home": {
+        "title": "General Work Permits",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new General Work Permit",
+        "createOrEditLabel": "Create or edit a General Work Permit",
+        "notFound": "No General Work Permits found"
+      },
+      "created": "A new General Work Permit is created with identifier { param }",
+      "updated": "A General Work Permit is updated with identifier { param }",
+      "deleted": "A General Work Permit is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete General Work Permit { id }?"
+      },
+      "detail": {
+        "title": "General Work Permit"
+      },
+      "id": "ID",
+      "approval": "Approval",
+      "code": "Code",
+      "description": "Description",
+      "memo": "Memo",
+      "planFinishTime": "Plan Finish Time",
+      "planStartTime": "Plan Start Time"
+    }
+  }
+}

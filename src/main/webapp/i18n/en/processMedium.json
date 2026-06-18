@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "processMedium": {
+      "home": {
+        "title": "Process Mediums",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Process Medium",
+        "createOrEditLabel": "Create or edit a Process Medium",
+        "notFound": "No Process Mediums found"
+      },
+      "created": "A new Process Medium is created with identifier { param }",
+      "updated": "A Process Medium is updated with identifier { param }",
+      "deleted": "A Process Medium is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Process Medium { id }?"
+      },
+      "detail": {
+        "title": "Process Medium"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

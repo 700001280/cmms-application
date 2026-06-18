@@ -1,0 +1,28 @@
+{
+  "cmmsApplicationApp": {
+    "technicalObjectLubrication": {
+      "home": {
+        "title": "Technical Object Lubrications",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Technical Object Lubrication",
+        "createOrEditLabel": "创建或编辑 Technical Object Lubrication",
+        "notFound": "No Technical Object Lubrications found"
+      },
+      "created": "Technical Object Lubrication { param } 创建成功",
+      "updated": "Technical Object Lubrication { param } 更新成功",
+      "deleted": "Technical Object Lubrication { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Technical Object Lubrication { id } 吗？"
+      },
+      "detail": {
+        "title": "Technical Object Lubrication"
+      },
+      "id": "ID",
+      "cycleOfInterval": "Cycle Of Interval",
+      "cycleOfRuntime": "Cycle Of Runtime",
+      "description": "Description",
+      "fillINGQuantity": "Fill ING Quantity",
+      "lubricationPoint": "Lubrication Point"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceDefine": {
+      "home": {
+        "title": "Key Performance Defines",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Key Performance Define",
+        "createOrEditLabel": "Create or edit a Key Performance Define",
+        "notFound": "No Key Performance Defines found"
+      },
+      "created": "A new Key Performance Define is created with identifier { param }",
+      "updated": "A Key Performance Define is updated with identifier { param }",
+      "deleted": "A Key Performance Define is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Key Performance Define { id }?"
+      },
+      "detail": {
+        "title": "Key Performance Define"
+      },
+      "id": "ID",
+      "dataFrom": "Data From",
+      "dataOwner": "Data Owner",
+      "defineDescription": "Define Description",
+      "monthScoreDefine": "Month Score Define",
+      "percent": "Percent",
+      "performanceWeight": "Performance Weight",
+      "performanceYear": "Performance Year",
+      "serialNumber": "Serial Number",
+      "yearTodayScoreDefine": "Year Today Score Define"
+    }
+  }
+}

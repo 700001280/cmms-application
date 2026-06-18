@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "preventiveMaintenancePlan": {
+      "home": {
+        "title": "Preventive Maintenance Plans",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Preventive Maintenance Plan",
+        "createOrEditLabel": "Create or edit a Preventive Maintenance Plan",
+        "notFound": "No Preventive Maintenance Plans found"
+      },
+      "created": "A new Preventive Maintenance Plan is created with identifier { param }",
+      "updated": "A Preventive Maintenance Plan is updated with identifier { param }",
+      "deleted": "A Preventive Maintenance Plan is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Preventive Maintenance Plan { id }?"
+      },
+      "detail": {
+        "title": "Preventive Maintenance Plan"
+      },
+      "id": "ID",
+      "baseRuntime": "Base Runtime",
+      "description": "Description",
+      "serialNumber": "Serial Number",
+      "startDate": "Start Date"
+    }
+  }
+}

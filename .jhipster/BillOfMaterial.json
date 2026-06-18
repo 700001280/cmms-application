@@ -1,0 +1,90 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055506"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "bill_of_material",
+  "fields": [
+    {
+      "fieldName": "constTypeMaterial",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "dimension",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "drawingNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "ehssCritical",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "grossWeight",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "localDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "modelNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "partNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "regulatory",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "safetyStock",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "serialNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "setSize",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "tag",
+      "fieldType": "String",
+      "fieldValidateRules": ["unique", "maxlength"],
+      "fieldValidateRulesMaxlength": "125"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "BillOfMaterial",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

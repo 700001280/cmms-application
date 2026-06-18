@@ -1,0 +1,74 @@
+{
+  "annotations": {
+    "changelogDate": "20260618055504"
+  },
+  "applications": ["*"],
+  "dto": "mapstruct",
+  "entityTableName": "fixed_asset",
+  "fields": [
+    {
+      "fieldName": "acquiredDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "assetCode",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "capitalizedDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "capitalizedValue",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "depreciationRate",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "depreciationStartDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "depreciationYear",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String",
+      "fieldValidateRules": ["required", "maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "disposedDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "localDescription",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "memo",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    },
+    {
+      "fieldName": "projectNumber",
+      "fieldType": "String",
+      "fieldValidateRules": ["maxlength"],
+      "fieldValidateRulesMaxlength": "255"
+    }
+  ],
+  "jpaMetamodelFiltering": true,
+  "name": "FixedAsset",
+  "pagination": "pagination",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}

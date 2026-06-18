@@ -1,0 +1,27 @@
+{
+  "cmmsApplicationApp": {
+    "preventiveMaintenancePlan": {
+      "home": {
+        "title": "Preventive Maintenance Plans",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Preventive Maintenance Plan",
+        "createOrEditLabel": "创建或编辑 Preventive Maintenance Plan",
+        "notFound": "No Preventive Maintenance Plans found"
+      },
+      "created": "Preventive Maintenance Plan { param } 创建成功",
+      "updated": "Preventive Maintenance Plan { param } 更新成功",
+      "deleted": "Preventive Maintenance Plan { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Preventive Maintenance Plan { id } 吗？"
+      },
+      "detail": {
+        "title": "Preventive Maintenance Plan"
+      },
+      "id": "ID",
+      "baseRuntime": "Base Runtime",
+      "description": "Description",
+      "serialNumber": "Serial Number",
+      "startDate": "Start Date"
+    }
+  }
+}

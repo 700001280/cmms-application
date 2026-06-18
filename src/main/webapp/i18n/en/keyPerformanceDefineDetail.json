@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "keyPerformanceDefineDetail": {
+      "home": {
+        "title": "Key Performance Define Details",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Key Performance Define Detail",
+        "createOrEditLabel": "Create or edit a Key Performance Define Detail",
+        "notFound": "No Key Performance Define Details found"
+      },
+      "created": "A new Key Performance Define Detail is created with identifier { param }",
+      "updated": "A Key Performance Define Detail is updated with identifier { param }",
+      "deleted": "A Key Performance Define Detail is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Key Performance Define Detail { id }?"
+      },
+      "detail": {
+        "title": "Key Performance Define Detail"
+      },
+      "id": "ID",
+      "performance": "Performance",
+      "rate": "Rate",
+      "score": "Score"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cmmsApplicationApp": {
+    "activityStatus": {
+      "home": {
+        "title": "Activity Statuses",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Activity Status",
+        "createOrEditLabel": "Create or edit a Activity Status",
+        "notFound": "No Activity Statuses found"
+      },
+      "created": "A new Activity Status is created with identifier { param }",
+      "updated": "A Activity Status is updated with identifier { param }",
+      "deleted": "A Activity Status is deleted with identifier { param }",
+      "delete": {
+        "question": "Are you sure you want to delete Activity Status { id }?"
+      },
+      "detail": {
+        "title": "Activity Status"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description"
+    }
+  }
+}

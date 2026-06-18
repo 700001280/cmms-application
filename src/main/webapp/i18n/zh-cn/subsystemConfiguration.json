@@ -1,0 +1,29 @@
+{
+  "cmmsApplicationApp": {
+    "subsystemConfiguration": {
+      "home": {
+        "title": "Subsystem Configurations",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Subsystem Configuration",
+        "createOrEditLabel": "创建或编辑 Subsystem Configuration",
+        "notFound": "No Subsystem Configurations found"
+      },
+      "created": "Subsystem Configuration { param } 创建成功",
+      "updated": "Subsystem Configuration { param } 更新成功",
+      "deleted": "Subsystem Configuration { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Subsystem Configuration { id } 吗？"
+      },
+      "detail": {
+        "title": "Subsystem Configuration"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "orderBy": "Order By",
+      "remark": "Remark",
+      "state": "State",
+      "url": "Url"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cmmsApplicationApp": {
+    "activityInitiator": {
+      "home": {
+        "title": "Activity Initiators",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "创建新 Activity Initiator",
+        "createOrEditLabel": "创建或编辑 Activity Initiator",
+        "notFound": "No Activity Initiators found"
+      },
+      "created": "Activity Initiator { param } 创建成功",
+      "updated": "Activity Initiator { param } 更新成功",
+      "deleted": "Activity Initiator { param } 删除成功",
+      "delete": {
+        "question": "你确定要删除 Activity Initiator { id } 吗？"
+      },
+      "detail": {
+        "title": "Activity Initiator"
+      },
+      "id": "ID",
+      "code": "Code",
+      "description": "Description",
+      "showEnable": "Show Enable"
+    }
+  }
+}
